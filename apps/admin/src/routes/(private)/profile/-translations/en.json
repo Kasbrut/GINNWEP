@@ -1,0 +1,206 @@
+{
+	"access": {
+		"ability": {
+			"admins_manage": "Manage admins",
+			"billing_manage": "Manage billing",
+			"billing_pii_reveal": "Reveal billing PII",
+			"billing_view": "View billing",
+			"notifications_manage": "Manage notifications",
+			"users_impersonate": "Impersonate users",
+			"users_manage": "Manage users"
+		},
+		"copy_user_id": "Copy user ID",
+		"no_permissions": "No permissions",
+		"permissions": "Permissions",
+		"sign_in_method": "Sign-in method",
+		"source": {
+			"email_otp": "Email code",
+			"invite_accept": "Invite",
+			"magic_link": "Magic link",
+			"oauth": "Social login",
+			"passkey": "Passkey",
+			"password": "Password",
+			"password_reset": "Password reset"
+		},
+		"title": "Access",
+		"user_id": "User ID"
+	},
+	"account": {
+		"email_field": {
+			"change_success": "Your email address has been updated.",
+			"code_sent_new": "We sent a verification code to {{email}}.",
+			"codes_sent_both": "We sent a code to {{currentEmail}} and to {{email}}.",
+			"confirm_button": "Confirm email change",
+			"current_code_label": "Code from your current email",
+			"new_code_label": "Code from the new email",
+			"validation": {
+				"invalid": "Enter a valid email address.",
+				"unchanged": "Enter a new email different from the current one."
+			}
+		},
+		"personal_data": {
+			"name_max": "Name must be at most 100 characters.",
+			"name_required": "Enter your name.",
+			"title": "Personal data"
+		},
+		"update_success": "Profile updated successfully."
+	},
+	"delete_account": {
+		"confirm_button": "Confirm deletion",
+		"confirm_prompt": "You're about to permanently delete your account. This action cannot be undone.",
+		"description": "Permanently delete your account and all associated data. This action cannot be undone.",
+		"description_email": "We'll send a confirmation email. Click the link within 24 hours to permanently delete your account.",
+		"description_password": "Enter your current password to request deletion. We'll send a confirmation email; click the link within 24 hours to complete the removal.",
+		"email_sent": "Check your inbox to confirm account deletion.",
+		"password_required": "Please enter your password.",
+		"send_email": "Send confirmation email",
+		"success": "Account deleted."
+	},
+	"meta_title": "Profile | React FE starter",
+	"nav": {
+		"personal": "Personal data",
+		"security": "Security",
+		"sessions": "Sessions"
+	},
+	"security": {
+		"access": {
+			"change_email": "Change email",
+			"description": "Update the password used to sign in to your account.",
+			"error": "Failed to update password. Please try again.",
+			"linked_accounts": {
+				"connect": "Connect",
+				"disconnect": "Disconnect",
+				"disconnected": "Account disconnected.",
+				"email_label": "Email & password",
+				"empty": "No connected accounts.",
+				"error": "Failed to load linked accounts.",
+				"title": "Sign-in methods"
+			},
+			"otp_hint": "We'll email you a code to authorize the password change.",
+			"passkeys": {
+				"add": "Add passkey",
+				"delete": {
+					"confirm": "Delete",
+					"description": "You won't be able to sign in with \"{{name}}\" anymore. This can't be undone.",
+					"success": "Passkey deleted.",
+					"title": "Delete passkey?"
+				},
+				"description": "Sign in without a password using your device's fingerprint, face, or PIN.",
+				"empty": "You haven't added any passkeys yet.",
+				"enroll": {
+					"description": "Give this passkey a name so you can recognize it later, then follow your device's prompt.",
+					"name_label": "Name (optional)",
+					"name_placeholder": "e.g. MacBook Touch ID",
+					"submit": "Create passkey",
+					"success": "Passkey added.",
+					"title": "Add a passkey"
+				},
+				"error": "We couldn't load your passkeys.",
+				"list": {
+					"created": "Added {{date}}",
+					"delete": "Delete",
+					"device_bound": "This device",
+					"last_used": "Last used {{date}}",
+					"never_used": "Never used",
+					"rename": "Rename",
+					"synced": "Synced"
+				},
+				"rename": {
+					"name_label": "Name",
+					"name_placeholder": "Passkey name",
+					"submit": "Save",
+					"success": "Passkey renamed.",
+					"title": "Rename passkey"
+				},
+				"title": "Passkeys",
+				"unnamed": "Unnamed passkey",
+				"unsupported": "This browser doesn't support passkeys. You can still sign in with your password."
+			},
+			"revoke_other_sessions": "Sign out from other devices",
+			"submit": "Update password",
+			"success": "Password updated successfully.",
+			"title": "Access",
+			"totp_hint": "Enter the code from your authenticator app to change your password.",
+			"two_factor": {
+				"add_authenticator": "Add authenticator",
+				"backup_codes_acknowledge": "I have saved my recovery codes",
+				"backup_codes_copied": "Backup codes copied.",
+				"backup_codes_copy": "Copy codes",
+				"backup_codes_done": "Done",
+				"backup_codes_download": "Download .txt",
+				"backup_codes_label": "Save these backup codes, each can be used once if you lose access to your authenticator.",
+				"backup_codes_title": "Save your backup codes",
+				"continue_setup": "Continue",
+				"device_added": "Added {{date}}",
+				"device_name_label": "Device name (optional)",
+				"device_name_placeholder": "e.g. Personal phone",
+				"device_removed": "Authenticator removed.",
+				"device_saved_inactive": "Saved {{date}} - Not used while 2FA is off",
+				"device_unnamed": "Authenticator",
+				"disable": "Disable",
+				"disable_prompt": "Confirm it's you to turn off two-factor authentication.",
+				"disable_tab_recovery": "Recovery code",
+				"disable_tab_totp": "Authenticator",
+				"disable_title": "Disable two-factor authentication",
+				"disabled": "Two-factor authentication disabled.",
+				"dismiss_setup": "Dismiss",
+				"email_code_sent": "Verification code sent. Check your inbox.",
+				"email_resend_code": "Resend code",
+				"email_send_code": "Send code",
+				"enable": "Enable 2FA",
+				"enabled": "Two-factor authentication enabled.",
+				"label": "Two-factor authentication",
+				"open_in_authenticator": "Open in authenticator app",
+				"recovery_code_label": "Recovery code",
+				"recovery_code_placeholder": "Enter a backup recovery code",
+				"regenerate_backup_codes": "Regenerate codes",
+				"remove_device": "Remove",
+				"remove_device_description": "Remove {{name}} from your authenticator apps. This device will no longer generate valid sign-in codes.",
+				"remove_device_title": "Remove authenticator?",
+				"saved_authenticators_desc": "Saved apps are inactive until you enable 2FA again.",
+				"secret_label": "Can't scan? Enter this key manually:",
+				"set_up": "Set up 2FA",
+				"setup_title": "Set up authenticator app",
+				"status_inactive": "Inactive",
+				"summary_off": "Add a second step at sign-in with an authenticator app like Google Authenticator, Authy, or 1Password.",
+				"summary_on": "You'll enter a code from your authenticator app at sign-in.",
+				"totp_uri_label": "Scan this QR code with your authenticator app, or open it directly on this device.",
+				"verify": "Verify",
+				"verify_hint": "Enter the 6-digit code from your authenticator app to finish enabling 2FA.",
+				"verify_label": "Verification code"
+			},
+			"use_current_password": "Use your current password instead",
+			"use_email_code": "Don't have a password? Use an email code",
+			"validation": {
+				"current_required": "Please enter your current password.",
+				"max": "Password must be at most 255 characters."
+			}
+		},
+		"email": {
+			"title": "Email"
+		},
+		"password": {
+			"title": "Password"
+		},
+		"sessions": {
+			"current_badge": "This device",
+			"description": "Review the devices currently signed in to your account and revoke any you don't recognize.",
+			"empty": "No active sessions found.",
+			"error": "Failed to load sessions.",
+			"revoke": "Sign out",
+			"revoke_confirm": "Sign out from this device?",
+			"revoke_error": "Failed to sign out from this session.",
+			"revoke_success": "Signed out from device.",
+			"signed_in": "Signed in {{date}}",
+			"status_expired": "Expired",
+			"status_revoked": "Revoked",
+			"title": "Active sessions",
+			"unknown_device": "Unknown device",
+			"unknown_location": "Unknown location"
+		}
+	},
+	"settings": {
+		"account_description": "Your personal data, security and active sessions."
+	},
+	"title": "Profile"
+}

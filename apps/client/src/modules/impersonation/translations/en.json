@@ -1,0 +1,16 @@
+{
+	"actions": {
+		"impersonate": "Impersonate",
+		"open_failed": "Unable to open the impersonation tab. Check your popup blocker and try again."
+	},
+	"banner_description": "You are using the client app as {{user}}.",
+	"banner_title": "Impersonation active",
+	"exit": "Exit",
+	"landing": {
+		"back_to_login": "Back to login",
+		"error_title": "Unable to start impersonation",
+		"invalid": "Open a fresh impersonation link from the admin console.",
+		"loading": "We are opening the front-office session for this user.",
+		"loading_title": "Starting impersonation"
+	}
+}

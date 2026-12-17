@@ -1,0 +1,19 @@
+{
+	"notification_toggle": {
+		"description": "Ricevi notifiche sulle nuove attività anche quando l'app non è aperta.",
+		"errors": {
+			"unsubscribe_failed": "Impossibile disattivare le notifiche. Riprova."
+		},
+		"label": "Notifiche del browser",
+		"retry": "Riprova",
+		"status": {
+			"denied": "Le notifiche sono bloccate dal browser. Riabilitale nelle preferenze del sito e ricarica la pagina.",
+			"offline": "Sei offline. Controlla la connessione, poi riprova ad attivare le notifiche.",
+			"retryable_error": "Non è stato possibile attivare le notifiche per un problema temporaneo. Riprova quando vuoi.",
+			"service_worker_unavailable": "La configurazione push del browser non è riuscita. Ricarica la pagina o verifica che i service worker siano consentiti per questo sito.",
+			"unavailable": "Le notifiche push non sono ancora configurate su questo server.",
+			"unsubscribing": "Disattivazione delle notifiche…",
+			"unsupported": "Il tuo browser non supporta le notifiche push."
+		}
+	}
+}

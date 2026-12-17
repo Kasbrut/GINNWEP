@@ -1,0 +1,28 @@
+{
+	"name": "@repo/sdk",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"sideEffects": false,
+	"exports": {
+		".": "./src/index.ts",
+		"./asset-constants": "./src/asset-constants.ts",
+		"./env-vars": "./src/env-vars.ts",
+		"./server-sdk": "./src/server-sdk.ts",
+		"./gen": "./src/gen.ts",
+		"./zod": "./src/zod.ts",
+		"./backoffice-abilities": "./src/backoffice-abilities.ts"
+	},
+	"scripts": {
+		"types": "tsc --noEmit"
+	},
+	"dependencies": {
+		"@humanstech/humans-backend-backbone-v0-sdk": "catalog:",
+		"@tanstack/react-query": "catalog:",
+		"zod": "catalog:"
+	},
+	"devDependencies": {
+		"@repo/config": "workspace:*",
+		"vite": "catalog:"
+	}
+}

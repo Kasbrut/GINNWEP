@@ -1,0 +1,306 @@
+{
+	"cancel": {
+		"back_to_plans": "Torna ai piani",
+		"body": "Nessun addebito effettuato. L'ordine in attesa scadrà da solo — puoi avviare un nuovo checkout quando vuoi.",
+		"title": "Checkout annullato",
+		"view_orders": "Vedi gli ordini"
+	},
+	"catalog": {
+		"buy": "Acquista",
+		"change_plan": "Cambia piano",
+		"current_plan": "Piano attuale",
+		"empty": "Al momento non c'è nulla da acquistare.",
+		"interval": {
+			"day": "giorno",
+			"month": "mese",
+			"n_day": "{{count}} giorni",
+			"n_month": "{{count}} mesi",
+			"n_week": "{{count}} settimane",
+			"n_year": "{{count}} anni",
+			"week": "settimana",
+			"year": "anno"
+		},
+		"manage_subscription": "Gestisci abbonamento",
+		"next_image": "Immagine successiva",
+		"per_interval": "/ {{interval}}",
+		"plans_description": "Prezzi semplici e trasparenti che crescono con te. Cambia piano o disdici quando vuoi.",
+		"plans_empty": "Al momento non ci sono piani in abbonamento disponibili.",
+		"plans_heading": "Scegli il tuo piano",
+		"plans_title": "Piani",
+		"previous_image": "Immagine precedente",
+		"products_title": "Prodotti",
+		"subscribe": "Abbonati",
+		"vat_note": "+ IVA"
+	},
+	"checkout": {
+		"apply": "Applica",
+		"authenticate": "Autentica su Stripe",
+		"billing_details": "Dati di fatturazione",
+		"billing_details_description": "Usati per calcolare l'IVA sul tuo ordine.",
+		"business": "Azienda",
+		"card_declined": "Carta rifiutata. Prova con un'altra carta o paga sulla pagina Stripe.",
+		"country": "Paese",
+		"coupon": "Codice coupon",
+		"customer_type": "Sono un",
+		"discount": "Sconto",
+		"email_unverified": "Verifica la tua email per completare l'acquisto.",
+		"errors": {
+			"country_required": "Seleziona il tuo paese.",
+			"vat_required": "Inserisci la partita IVA."
+		},
+		"hosted_note": "Completerai il pagamento sulla pagina sicura di Stripe.",
+		"individual": "Privato",
+		"manage_cards": "Gestisci le carte",
+		"new_card": "Carta nuova — pagina Stripe",
+		"order_summary": "Riepilogo ordine",
+		"pay": "Paga {{total}}",
+		"pay_loading": "Calcolo…",
+		"pay_saved": "Paga {{total}} con la carta salvata",
+		"pay_unavailable": "Pagamento non disponibile",
+		"payment_description": "Tutte le transazioni sono sicure e crittografate.",
+		"payment_method": "Metodo di pagamento",
+		"qty": "Qtà {{count}}",
+		"quote_error": "Non siamo riusciti a calcolare il totale. Modifica i dati e riprova.",
+		"requires_action": "La carta richiede l'autenticazione (3DS). Completa il pagamento sulla pagina Stripe.",
+		"subtotal": "Subtotale",
+		"title": "Checkout",
+		"total": "Totale",
+		"vat": "IVA",
+		"vat_id": "Partita IVA",
+		"vat_rate": "IVA ({{rate}}%)",
+		"verify_email": "Verifica email",
+		"vies": {
+			"not_applicable": "",
+			"not_validated": "IVA piena applicata.",
+			"validated": "Reverse charge applicato (niente IVA)."
+		},
+		"vies_reasons": {
+			"invalid": "La partita IVA sembra non valida — correggila per applicare il reverse charge.",
+			"unavailable": "VIES non è raggiungibile al momento — riprova più tardi.",
+			"unconfigured": "La verifica VIES non è attiva — applicata IVA piena."
+		}
+	},
+	"documents": {
+		"credit_note": "Nota di credito",
+		"receipt": "Ricevuta",
+		"title": "Documenti"
+	},
+	"errors": {
+		"generic": "Qualcosa è andato storto con il pagamento. Riprova."
+	},
+	"features": {
+		"state": {
+			"active": "Attiva",
+			"canceled": "Annullata",
+			"finalizing": "Finalizzazione…",
+			"none": "Nessun accesso",
+			"past_due": "Pagamento richiesto"
+		}
+	},
+	"fiscal": {
+		"address": "Indirizzo di fatturazione",
+		"address_city": "Città",
+		"address_line1": "Indirizzo riga 1",
+		"address_line2": "Indirizzo riga 2",
+		"address_postal_code": "CAP",
+		"address_region": "Regione",
+		"billing_email": "Email di fatturazione",
+		"download_data": "Scarica i miei dati",
+		"downloading": "Download…",
+		"empty": "Nessun profilo fiscale ancora. Completa un checkout per impostare i tuoi dati di fatturazione.",
+		"errors": {
+			"customer_type_required": "Seleziona se sei un privato o un'azienda.",
+			"email_invalid": "Inserisci un indirizzo email valido."
+		},
+		"impact_subtitle": "I tuoi abbonamenti attivi sarebbero interessati. Trattamento fiscale: {{tax}}.",
+		"legal_name": "Ragione sociale",
+		"preview": "Anteprima impatto sui rinnovi",
+		"previewing": "Calcolo in corso…",
+		"save": "Salva",
+		"saving": "Salvataggio…",
+		"tax_behavior": {
+			"exclusive": "IVA applicata",
+			"inclusive": "IVA inclusa",
+			"not_applicable": "Nessuna IVA",
+			"reverse_charge": "Reverse charge (senza IVA)"
+		},
+		"title": "Profilo fiscale",
+		"unknown_subscription": "Abbonamento"
+	},
+	"history": {
+		"date": "Data",
+		"description": "Descrizione",
+		"empty": "Nessun movimento di fatturazione.",
+		"status": "Stato",
+		"title": "Storico fatturazione",
+		"total": "Totale"
+	},
+	"nav_label": "Pagamenti",
+	"orders": {
+		"detail": {
+			"coupon": "Coupon {{code}}",
+			"discount": "Sconto",
+			"disputed": "Questo ordine è in contestazione — l'accesso è sospeso.",
+			"line_qty": "Qtà",
+			"lines_title": "Righe ordine",
+			"not_found": "Ordine non trovato.",
+			"paid_at_label": "Pagato il",
+			"placed_at": "Effettuato il {{date}}",
+			"refunded": "Questo ordine è stato rimborsato — l'accesso è sospeso.",
+			"subtotal": "Subtotale",
+			"summary": "Riepilogo",
+			"tax": "IVA",
+			"title": "Ordine {{ref}}",
+			"total": "Totale"
+		},
+		"ref": "Rif: {{ref}}",
+		"status": {
+			"canceled": "Annullato",
+			"disputed": "In contestazione",
+			"expired": "Scaduto",
+			"paid": "Pagato",
+			"pending": "In attesa",
+			"refunded": "Rimborsato"
+		}
+	},
+	"payment_methods": {
+		"add": "Aggiungi carta",
+		"adding": "Aggiunta…",
+		"default_badge": "Predefinita",
+		"delete": "Elimina",
+		"delete_body": "Questa carta verrà rimossa dal tuo account.",
+		"delete_body_in_use": "Questa carta supporta rinnovi attivi. Eliminarla disabiliterà il rinnovo automatico su quegli abbonamenti. L'accesso continua fino alla fine di ogni periodo.",
+		"delete_confirm": "Sì, elimina",
+		"delete_confirm_disable_renewals": "Elimina e disabilita i rinnovi",
+		"delete_title": "Eliminare il metodo di pagamento?",
+		"deleting": "Eliminazione…",
+		"empty": "Nessun metodo di pagamento salvato.",
+		"exp": "Scade {{month}}/{{year}}",
+		"set_default": "Imposta come predefinita",
+		"setting_default": "Impostazione…",
+		"status": {
+			"active": "Attiva",
+			"detached": "Scollegata",
+			"expired": "Scaduta",
+			"redacted": "Oscurata",
+			"suspended": "Sospesa"
+		},
+		"title": "Metodi di pagamento"
+	},
+	"paywall": {
+		"finalizing": "Attivazione dell'accesso…",
+		"title": "Questa funzionalità richiede un acquisto"
+	},
+	"receipts": {
+		"delivery_status": {
+			"failed": "Fallito",
+			"not_sent": "Non inviato",
+			"queued": "In coda",
+			"sent": "Inviato"
+		},
+		"detail": {
+			"coupon": "Coupon {{code}}",
+			"delivery": "Consegna",
+			"delivery_section": "Consegna",
+			"discount": "Sconto",
+			"issued_at_label": "Emessa il",
+			"not_found": "Ricevuta non trovata.",
+			"subtotal": "Subtotale",
+			"summary": "Riepilogo",
+			"tax": "IVA",
+			"title": "Ricevuta {{ref}}",
+			"total": "Totale"
+		},
+		"kind": {
+			"payment": "Pagamento",
+			"refund": "Rimborso"
+		},
+		"ref": "Rif: {{ref}}"
+	},
+	"return": {
+		"back_to_features": "Vai alle mie funzionalità",
+		"expired_body": "La finestra di pagamento è scaduta senza pagamento. Puoi avviare un nuovo checkout.",
+		"expired_title": "Checkout scaduto",
+		"failed_body": "Controlla i tuoi ordini o riprova l'acquisto.",
+		"failed_title": "Non siamo riusciti a confermare l'ordine",
+		"finalizing_body": "Stiamo confermando il pagamento. Può richiedere un momento — non serve pagare di nuovo.",
+		"finalizing_title": "Completamento dell'acquisto…",
+		"frozen_body": "Questo ordine è stato rimborsato o contestato, quindi l'accesso è in pausa.",
+		"frozen_title": "Accesso sospeso",
+		"go_to_payment_methods": "Vai ai metodi di pagamento",
+		"missing_body": "Non siamo riusciti ad associare questo ritorno a un checkout su questo dispositivo.",
+		"missing_title": "Niente da mostrare qui",
+		"paid_body": "Il tuo accesso è ora attivo.",
+		"paid_title": "Acquisto completato",
+		"setup_body": "Stiamo confermando il metodo di pagamento. Apparirà una volta confermato dal provider.",
+		"setup_title": "Salvataggio della carta…"
+	},
+	"settings": {
+		"billing_details_description": "Dati fiscali, indirizzo di fatturazione ed export dei dati.",
+		"description": "Gestisci metodi di pagamento e dati di fatturazione.",
+		"features_description": "Cosa sbloccano i tuoi acquisti e abbonamenti.",
+		"features_empty": "Nessuna funzionalità sbloccata.",
+		"features_title": "Le mie funzionalità",
+		"nav_label": "Impostazioni",
+		"payment_methods_description": "Vedi e aggiorna le tue carte salvate.",
+		"title": "Fatturazione"
+	},
+	"subscriptions": {
+		"browse_plans": "Sfoglia i piani",
+		"cadence": "Ogni {{interval}}",
+		"detail": {
+			"accept_renewal": "Accetta nuovo totale ({{total}})",
+			"access": "Accesso",
+			"actions": "Azioni",
+			"auto_renew_off": "Il rinnovo automatico è disattivato. L'accesso continua fino al {{date}}.",
+			"cadence": "Cadenza di fatturazione",
+			"cancel": "Annulla abbonamento",
+			"cancel_body": "L'accesso continuerà fino alla fine del periodo corrente.",
+			"cancel_confirm": "Sì, annulla",
+			"cancel_scheduled_body": "La modifica di piano programmata verrà rimossa e il piano attuale resta attivo.",
+			"cancel_scheduled_change": "Annulla modifica programmata",
+			"cancel_scheduled_confirm": "Sì, annulla la modifica",
+			"cancel_scheduled_title": "Annullare la modifica programmata?",
+			"cancel_title": "Annullare l'abbonamento?",
+			"canceling": "Annullamento…",
+			"change_plan": "Cambia piano",
+			"current_period": "Periodo corrente",
+			"downgrade_body": "Il piano cambierà il {{date}}. Nuovo totale ricorrente: {{total}}.",
+			"downgrade_confirm": "Programma downgrade",
+			"downgrade_to_title": "Scendi a {{name}}",
+			"fix_fiscal": "Aggiorna profilo fiscale",
+			"held_renewal_body": "Un ricalcolo fiscale ha bloccato il prossimo rinnovo. Accetta il nuovo totale o aggiorna il tuo profilo fiscale.",
+			"held_renewal_title": "Rinnovo sospeso",
+			"info": "Dettagli",
+			"next_renewal": "Prossimo rinnovo",
+			"not_found": "Abbonamento non trovato.",
+			"resume": "Riprendi abbonamento",
+			"resuming": "Ripresa…",
+			"scheduled_change": "Modifica piano programmata per il {{date}}.",
+			"scheduling": "Programmazione…",
+			"unknown": "Sconosciuto",
+			"upgrade_confirm": "Conferma upgrade",
+			"upgrade_due_today": "Da pagare oggi: {{total}}",
+			"upgrade_failed": "La carta è stata rifiutata. Prova un altro metodo di pagamento.",
+			"upgrade_new_recurring": "Nuovo totale ricorrente: {{total}}",
+			"upgrade_requires_action": "La carta richiede autenticazione. Nessun addebito effettuato.",
+			"upgrade_success": "Piano aggiornato.",
+			"upgrade_title": "Passa a {{name}}",
+			"upgrading": "Aggiornamento…"
+		},
+		"empty": "Non hai ancora abbonamenti.",
+		"manage": "Gestisci",
+		"price_label": "Prezzo",
+		"price_per_interval": "{{price}} / {{interval}}",
+		"renews_at": "Rinnovo il {{date}}",
+		"status": {
+			"canceled": "Annullato",
+			"failed": "Fallito",
+			"processing": "In elaborazione",
+			"scheduled": "Attivo",
+			"skipped": "Saltato",
+			"succeeded": "Completato"
+		},
+		"title": "Abbonamenti"
+	}
+}

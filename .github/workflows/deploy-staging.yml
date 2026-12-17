@@ -1,0 +1,109 @@
+name: Deploy staging
+
+on:
+  push:
+    branches:
+      - staging
+    # Cheap pre-gate so the workflow doesn't spin up for unrelated changes;
+    # turbo --affected then refines which app(s) actually deploy.
+    paths:
+      - 'apps/admin/**'
+      - 'apps/client/**'
+      - 'packages/**'
+      - 'pnpm-lock.yaml'
+      - 'package.json'
+      - 'turbo.json'
+      - '.nvmrc'
+      - '.github/workflows/deploy-staging.yml'
+  workflow_dispatch: {}
+
+permissions:
+  id-token: write
+  contents: read
+
+concurrency:
+  group: deploy-staging-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  detect:
+    name: Detect affected apps
+    runs-on: ubuntu-latest
+    outputs:
+      # JSON array of apps to deploy, e.g. ["client"], ["admin","client"], or [].
+      apps: ${{ steps.set.outputs.apps }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # turbo --affected diffs against the push base, so the base commit
+          # must be present in the local history.
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+
+      # Detect affected apps WITHOUT a full workspace install. A turbo dry run
+      # only needs the package graph (package.json files + pnpm-lock.yaml) and
+      # git history, so we run turbo standalone via `pnpm dlx`, pinned to the
+      # version resolved in the lockfile. This keeps the gating job cheap —
+      # the real install happens later, only in the apps that actually deploy.
+      #
+      # turbo's dry run emits a `build` task for every package in the affected
+      # graph, including packages with no build script (command "<NONEXISTENT>").
+      # Only the apps (@repo/client, @repo/admin) have a real build command, so
+      # we keep build tasks whose command is not "<NONEXISTENT>" — that set IS
+      # the set of apps to deploy. Without this filter, packages (sdk/i18n/ui)
+      # leak into the matrix and fail in deploy-staging-app.yml (no SPA shell).
+      # A manual dispatch or an unusable base SHA falls back to deploying both.
+      - name: Compute affected app matrix
+        id: set
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            echo 'apps=["admin","client"]' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          turbo_version=$(grep -m1 -oE 'turbo@[0-9]+\.[0-9]+\.[0-9]+' pnpm-lock.yaml | cut -d@ -f2)
+          export TURBO_SCM_BASE="$BEFORE"
+          export TURBO_SCM_HEAD="${{ github.sha }}"
+          if out=$(pnpm dlx turbo@"$turbo_version" run build --affected --dry=json 2> turbo-err.log) \
+            && apps=$(printf '%s' "$out" | jq -c '[.tasks[] | select(.task == "build" and .command != "<NONEXISTENT>") | .package | ltrimstr("@repo/")] | unique'); then
+            echo "apps=${apps}" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::affected detection failed; deploying both apps as a fallback"
+            cat turbo-err.log || true
+            echo 'apps=["admin","client"]' >> "$GITHUB_OUTPUT"
+          fi
+
+  deploy:
+    name: Deploy
+    needs: detect
+    if: ${{ needs.detect.outputs.apps != '[]' && needs.detect.outputs.apps != '' }}
+    strategy:
+      # The two app deploys are independent — one failing must not cancel the other.
+      fail-fast: false
+      matrix:
+        app: ${{ fromJSON(needs.detect.outputs.apps) }}
+    uses: humanstech/shared-github-actions/.github/workflows/staging-frontend-csr.yml@main
+    with:
+      app: ${{ matrix.app }}
+      # `-- --mode staging` forwards the vite mode flag to the app's build task,
+      # matching deploy-pr-preview.yml. Vite still builds with NODE_ENV=production
+      # (so `import.meta.env.PROD` stays true and Sentry initialises); the mode is
+      # what keeps the theme devtools panel in the staging bundle.
+      build-command: pnpm exec turbo run build --filter=@repo/${{ matrix.app }} -- --mode staging
+      dist-path: apps/${{ matrix.app }}/dist/client
+      spa-index-source: _shell.html
+      aws-role-arn: arn:aws:iam::724015501432:role/gh-action-react-starter-fe
+      aws-region: eu-central-1
+      s3-bucket: ${{ matrix.app == 'client' && vars.STAGING_CLIENT_S3_BUCKET || vars.STAGING_ADMIN_S3_BUCKET }}
+      cloudfront-distribution-id: ${{ matrix.app == 'client' && vars.STAGING_CLIENT_CLOUDFRONT_DISTRIBUTION_ID || vars.STAGING_ADMIN_BACKOFFICE_CLOUDFRONT_DISTRIBUTION_ID }}
+      vite-api-endpoint: ${{ matrix.app == 'client' && vars.STAGING_CLIENT_VITE_API_ENDPOINT || vars.STAGING_ADMIN_VITE_API_ENDPOINT }}
+      apple-app-site-association: ${{ matrix.app == 'client' }}
+    secrets: inherit

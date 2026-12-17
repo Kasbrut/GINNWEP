@@ -1,0 +1,41 @@
+{
+	"name": "starter-monorepo",
+	"private": true,
+	"version": "0.0.0",
+	"packageManager": "pnpm@11.5.3",
+	"type": "module",
+	"scripts": {
+		"preinstall": "npx only-allow pnpm",
+		"dev": "turbo run dev",
+		"dev:ssr": "turbo run dev:ssr",
+		"dev:ssr-all": "turbo run dev:ssr-all",
+		"build": "turbo run build",
+		"build:ssr": "turbo run build:ssr",
+		"build:ssr-all": "turbo run build:ssr-all",
+		"types": "turbo run types",
+		"i18n:validate": "turbo run i18n:validate",
+		"i18n:check": "turbo run i18n:check",
+		"agents:sync": "node scripts/agents/sync-codex-agents.js",
+		"agents:check": "node scripts/agents/sync-codex-agents.js --check",
+		"docs:check": "node scripts/docs/check-doc-paths.js",
+		"lint": "ultracite fix",
+		"lint:check": "ultracite check",
+		"shadcn": "cd packages/ui && pnpm dlx shadcn@latest",
+		"validate": "pnpm types && pnpm lint && pnpm docs:check && pnpm agents:check && pnpm i18n:check",
+		"prepare": "husky"
+	},
+	"dependencies": {
+		"srvx": "catalog:"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.4.0",
+		"@types/node": "catalog:",
+		"@types/react": "catalog:",
+		"@types/react-dom": "catalog:",
+		"husky": "^9.1.7",
+		"lint-staged": "^16.2.7",
+		"turbo": "latest",
+		"typescript": "catalog:",
+		"ultracite": "7.2.2"
+	}
+}

@@ -1,0 +1,46 @@
+{
+	"$schema": "https://turbo.build/schema.json",
+	"ui": "tui",
+	"tasks": {
+		"build": {
+			"dependsOn": ["^build", "types"],
+			"inputs": ["$TURBO_DEFAULT$", ".env*", "!**/src/routeTree.gen.ts"],
+			"outputs": ["dist/**", ".output/**"],
+			"env": ["VITE_*", "DEPLOY_ID"],
+			"passThroughEnv": ["NODE_OPTIONS", "CI"]
+		},
+		"build:ssr": {
+			"dependsOn": ["^build", "types"],
+			"inputs": ["$TURBO_DEFAULT$", ".env*", "!**/src/routeTree.gen.ts"],
+			"outputs": ["dist/**", ".output/**"],
+			"env": ["VITE_*", "DEPLOY_ID"],
+			"passThroughEnv": ["NODE_OPTIONS", "CI"]
+		},
+		"build:ssr-all": {
+			"dependsOn": ["^build", "types"],
+			"inputs": ["$TURBO_DEFAULT$", ".env*", "!**/src/routeTree.gen.ts"],
+			"outputs": ["dist/**", ".output/**"],
+			"env": ["VITE_*", "DEPLOY_ID"],
+			"passThroughEnv": ["NODE_OPTIONS", "CI"]
+		},
+		"dev": {
+			"cache": false,
+			"persistent": true
+		},
+		"dev:ssr": {
+			"cache": false,
+			"persistent": true
+		},
+		"dev:ssr-all": {
+			"cache": false,
+			"persistent": true
+		},
+		"types": {},
+		"i18n:validate": {
+			"cache": false
+		},
+		"i18n:check": {
+			"cache": false
+		}
+	}
+}

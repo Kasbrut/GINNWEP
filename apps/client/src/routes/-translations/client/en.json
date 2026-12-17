@@ -1,0 +1,104 @@
+{
+	"examples": {
+		"async_pickers": {
+			"description": "Server-driven combobox variants (single, search, multi-select) backed by an infinite query.",
+			"title": "Async pickers"
+		},
+		"button_link": {
+			"description": "TanStack Router Link styled as a Button with variants and disabled support.",
+			"title": "Button link"
+		},
+		"color_picker": {
+			"description": "OKLCH-based color picker with palette, sliders, eye-dropper, and format input.",
+			"title": "Color picker"
+		},
+		"date_input": {
+			"description": "Locale-aware text date input with a calendar trigger. This demo only accepts dates in 2026.",
+			"title": "Date input"
+		},
+		"date_picker": {
+			"description": "Responsive Popover/Drawer date pickers: single, range, and multiple selection.",
+			"title": "Date pickers"
+		},
+		"description": "Demo gallery for the shared components in src/components.",
+		"drop_zone": {
+			"cancel_upload": "Cancel upload",
+			"completed": "Completed",
+			"description": "Drag-and-drop file input and file item card showing uploading, success, and error states.",
+			"remove": "Remove file",
+			"retry_upload": "Retry upload",
+			"title": "Drop zone & file item",
+			"upload_complete_one": "{{count}} file uploaded",
+			"upload_complete_other": "{{count}} files uploaded",
+			"upload_failed_one": "{{count}} file failed to upload",
+			"upload_failed_other": "{{count}} files failed to upload",
+			"upload_progress": "Upload progress for {{name}}"
+		},
+		"filters": {
+			"all": "All",
+			"owner": "Owner",
+			"owner_badge": "Owner: {{value}}",
+			"owner_placeholder": "Enter an owner",
+			"status": "Status",
+			"status_options": {
+				"paused": "Paused"
+			}
+		},
+		"filters_sidebar": {
+			"description": "Sheet-based filter form with applied badges, removable filters, reset, and apply actions.",
+			"title": "Filters sidebar"
+		},
+		"infinite_virtual_list": {
+			"description": "Virtualized list that fetches the next page as the user scrolls.",
+			"title": "Infinite virtual list"
+		},
+		"inline_filters": {
+			"created": "Created",
+			"description": "Compact filter chips for select, date, date range, async select, and async multi-select.",
+			"due_date": "Due date",
+			"reviewers": "Reviewers",
+			"search_placeholder": "Search options",
+			"title": "Inline filters"
+		},
+		"input_currency": {
+			"description": "Currency amount input with locale-aware formatting and a searchable currency selector.",
+			"title": "Input currency"
+		},
+		"input_password": {
+			"description": "Password input with visibility toggle.",
+			"title": "Input password"
+		},
+		"input_phone": {
+			"description": "E.164 phone input with searchable country selector.",
+			"title": "Input phone"
+		},
+		"invalid_value": "{{value}} (invalid)",
+		"list_input_search": {
+			"description": "Debounced clearable search input bound to the URL search param.",
+			"title": "List input search"
+		},
+		"options": "Options",
+		"preview": "Preview",
+		"rich_text_editor": {
+			"description": "Plate-based rich text editor with toolbar, slash command, and mention support.",
+			"title": "Rich text editor"
+		},
+		"selected_value": "Selected: {{value}}",
+		"title": "Components",
+		"virtual_list": {
+			"description": "Windowed list powered by @tanstack/react-virtual with infinite scroll support.",
+			"item_label": "Item {{index}}",
+			"title": "Virtual list"
+		},
+		"web_push": {
+			"description": "Browser push notification opt-in. Uses VAPID, the service worker in public/web-push-sw.js, and the backend pipeline.",
+			"send_test": "Send test notification",
+			"send_test_disabled_hint": "Enable notifications to send a test push.",
+			"send_test_error": "Couldn't trigger the test notification.",
+			"send_test_message": "Test notification",
+			"send_test_success": "Test notification triggered.",
+			"send_test_title": "Test notification",
+			"title": "Web push notifications"
+		}
+	}
+}

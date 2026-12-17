@@ -1,0 +1,52 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+.eslintcache
+
+# turbo
+.turbo
+
+node_modules
+dist
+dist-ssr
+*.local
+*.local.*
+src/translations/missing/
+
+# directories and files
+.claude/repos/
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+build/
+remote-repo/
+coverage/
+dogfood-output/
+*.swp
+*.swo
+
+.env*
+!.env.example
+
+.tanstack/
+
+.starter-rendering-lab/
+
+.playwright-cli/
+.playwright-mcp/
+
+docs/superpowers/
+
+# superset worktree harness (not all devs use it)
+.superset/
+
+# agent worktrees, created inside the config directory it otherwise tracks
+.claude/worktrees/

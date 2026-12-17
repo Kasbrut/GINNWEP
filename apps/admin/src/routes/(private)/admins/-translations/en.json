@@ -1,0 +1,92 @@
+{
+	"abilities": {
+		"admins_manage": "Manage admins",
+		"billing_manage": "Manage billing",
+		"billing_pii_reveal": "Reveal billing PII",
+		"billing_view": "View billing",
+		"notifications_manage": "Manage notifications",
+		"users_impersonate": "Impersonate users",
+		"users_manage": "Manage users"
+	},
+	"actions": {
+		"change_role": "Change role",
+		"edit_abilities": "Edit abilities",
+		"open_menu": "Open actions menu",
+		"request_password_reset": "Request password reset",
+		"resend_invite": "Resend invite email"
+	},
+	"change_role": {
+		"description": "Update the role for {{email}}.",
+		"submit": "Save role",
+		"success": "Role updated.",
+		"title": "Change admin role"
+	},
+	"columns": {
+		"abilities": "Abilities",
+		"actions": "Actions",
+		"id": "ID",
+		"mfa": "2FA",
+		"role": "Role",
+		"status": "Status"
+	},
+	"delete_admin": {
+		"description": "Permanently delete the account for {{email}}. This action cannot be undone.",
+		"success": "Admin account deleted.",
+		"title": "Delete admin account"
+	},
+	"edit_abilities": {
+		"description": "Update the abilities granted to {{email}}.",
+		"submit": "Save abilities",
+		"success": "Abilities updated.",
+		"title": "Edit admin abilities"
+	},
+	"filters": {
+		"field": {
+			"abilities": "Abilities",
+			"role": "Role"
+		}
+	},
+	"invite": {
+		"abilities": "Abilities",
+		"abilities_placeholder": "Select abilities",
+		"abilities_search_empty": "No ability found",
+		"button": "Invite admin",
+		"description": "Send an invitation email to a new admin user.",
+		"email_placeholder": "name@example.com",
+		"error": "Failed to invite admin.",
+		"name_placeholder": "Full name",
+		"role": "Role",
+		"role_placeholder": "Select role",
+		"role_search_empty": "No role found",
+		"role_search_placeholder": "Search role...",
+		"submit": "Send invite",
+		"success": "Admin invited successfully.",
+		"title": "Invite a new admin",
+		"validation": {
+			"abilities_invalid": "Select at least one ability",
+			"email_invalid": "Enter a valid email",
+			"name_invalid": "Name is required",
+			"role_invalid": "Select a role"
+		}
+	},
+	"meta_title": "Admins | React FE starter",
+	"page_title": "Admins",
+	"request_password_reset": {
+		"confirm": "Send reset link",
+		"description": "Send a password reset link to {{email}}. The current password will remain valid until they pick a new one.",
+		"success": "Password reset link sent.",
+		"title": "Request password reset"
+	},
+	"resend_invite": {
+		"confirm": "Resend invite",
+		"description": "Resend the invitation email to {{email}}. The previous link will be invalidated.",
+		"success": "Invite resent.",
+		"title": "Resend invite email"
+	},
+	"search_placeholder": "Search admin...",
+	"status": {
+		"active": "Active",
+		"disabled": "Disabled",
+		"pending": "Pending invite"
+	}
+}

@@ -1,0 +1,73 @@
+:root {
+	--hljs-keyword: #d73a49;
+	--hljs-title: #6f42c1;
+	--hljs-attr: #005cc5;
+	--hljs-string: #032f62;
+	--hljs-built-in: #e36209;
+	--hljs-comment: #6a737d;
+	--hljs-name: #22863a;
+}
+
+.dark {
+	--hljs-keyword: #ff7b72;
+	--hljs-title: #d2a8ff;
+	--hljs-attr: #79c0ff;
+	--hljs-string: #a5d6ff;
+	--hljs-built-in: #ffa657;
+	--hljs-comment: #8b949e;
+	--hljs-name: #7ee787;
+}
+
+.hljs-doctag,
+.hljs-keyword,
+.hljs-meta .hljs-keyword,
+.hljs-template-tag,
+.hljs-template-variable,
+.hljs-type,
+.hljs-variable.language_ {
+	color: var(--hljs-keyword);
+}
+
+.hljs-title,
+.hljs-title.class_,
+.hljs-title.class_.inherited__,
+.hljs-title.function_ {
+	color: var(--hljs-title);
+}
+
+.hljs-attr,
+.hljs-attribute,
+.hljs-literal,
+.hljs-meta,
+.hljs-number,
+.hljs-operator,
+.hljs-variable,
+.hljs-selector-attr,
+.hljs-selector-class,
+.hljs-selector-id {
+	color: var(--hljs-attr);
+}
+
+.hljs-regexp,
+.hljs-string,
+.hljs-meta .hljs-string {
+	color: var(--hljs-string);
+}
+
+.hljs-built_in,
+.hljs-symbol {
+	color: var(--hljs-built-in);
+}
+
+.hljs-comment,
+.hljs-code,
+.hljs-formula {
+	color: var(--hljs-comment);
+}
+
+.hljs-name,
+.hljs-quote,
+.hljs-selector-pseudo,
+.hljs-selector-tag {
+	color: var(--hljs-name);
+}

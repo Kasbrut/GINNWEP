@@ -1,0 +1,55 @@
+name: Validate
+
+on:
+    pull_request:
+    push:
+        branches: [staging, main]
+
+concurrency:
+    group: validate-${{ github.head_ref || github.ref }}
+    cancel-in-progress: true
+
+jobs:
+    validate:
+        name: Types, lint and repo checks
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
+
+            - name: Setup pnpm
+              uses: pnpm/action-setup@v4
+
+            - name: Setup Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version-file: .nvmrc
+                  cache: pnpm
+
+            - run: pnpm install --frozen-lockfile
+
+            - name: Cache turbo
+              uses: actions/cache@v4
+              with:
+                  path: .turbo
+                  key: ${{ runner.os }}-turbo-validate-${{ github.sha }}
+                  restore-keys: |
+                      ${{ runner.os }}-turbo-validate-
+
+            - name: Type-check
+              run: pnpm types
+
+            # `pnpm lint` is `ultracite fix`, which writes. A gate that repairs what
+            # it is meant to catch always passes, so CI runs the non-writing check.
+            - name: Lint
+              run: pnpm lint:check
+
+            # These also run pre-commit. Repeating them here is what makes them
+            # hold: `git commit --no-verify` skips the hook, it does not skip CI.
+            - name: Codex agents in sync
+              run: pnpm agents:check
+
+            - name: Documented paths resolve
+              run: pnpm docs:check
+
+            - name: Translations are in locale parity
+              run: pnpm i18n:check

@@ -1,0 +1,24 @@
+{
+	"home": {
+		"cards": {
+			"admins": {
+				"cta": "Gestisci amministratori",
+				"label": "Amministratori"
+			},
+			"users": {
+				"cta": "Gestisci utenti",
+				"label": "Utenti"
+			}
+		},
+		"meta_title": "Dashboard | React FE starter",
+		"page_title": "Dashboard",
+		"welcome": "Bentornato, {{name}}",
+		"welcome_subtitle": "Ecco una rapida panoramica del tuo spazio di lavoro."
+	},
+	"profile": {
+		"role_field": {
+			"admin": "Amministratore",
+			"support": "Supporto"
+		}
+	}
+}

@@ -1,0 +1,48 @@
+#!/usr/bin/env sh
+# Reports the commit subject format from .claude/skills/git-workflow/SKILL.md.
+#
+# Advisory on purpose: it never fails the commit. A subject that misses the
+# convention reads differently, it does not break anything — nothing here
+# consumes the type, there is no changelog or release automation behind it. The
+# checks that do fail a commit are the ones where a violation means something is
+# wrong: a stale generated file, a documented path that does not exist, a locale
+# missing a key.
+#
+# So this prints what the convention is and lets the commit through.
+
+# Leading whitespace survives git's default cleanup, and a stray space would
+# otherwise reject a correctly-formed subject.
+subject=$(head -n 1 "$1" | sed 's/^[[:space:]]*//')
+
+# Skip messages git composes or reshapes rather than the author writing them.
+if git rev-parse -q --verify MERGE_HEAD >/dev/null 2>&1; then
+	exit 0
+fi
+case "$subject" in
+Merge\ * | Revert\ * | fixup!* | squash!* | amend!*) exit 0 ;;
+esac
+
+# Accepted: `type: summary`, `type(scope): summary`, either with a `!` breaking
+# marker. Matched with `case` rather than grep because `grep` is ugrep on some
+# machines here and parses a leading `-` in a pattern as an option.
+valid=0
+for type in feat fix refactor perf chore docs test ops style; do
+	case "$subject" in
+	"$type: "?* | "$type!: "?* | "$type("*"): "?* | "$type("*")!: "?*)
+		valid=1
+		break
+		;;
+	esac
+done
+
+if [ "$valid" -eq 0 ]; then
+	echo "commit-msg: subject usually reads '<type>: <imperative summary>'."
+	echo "  types: feat fix refactor perf chore docs test ops style"
+	echo "  got:   $subject"
+	echo "  see:   .claude/skills/git-workflow/SKILL.md"
+fi
+
+summary=${subject#*: }
+if [ "${#summary}" -gt 50 ]; then
+	echo "commit-msg: summary is ${#summary} characters, aim for 50 or fewer."
+fi

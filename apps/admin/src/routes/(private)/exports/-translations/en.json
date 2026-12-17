@@ -1,0 +1,48 @@
+{
+	"completed": {
+		"description": "The export is ready. The download should start automatically.",
+		"title": "Export ready"
+	},
+	"details": {
+		"expires_at": "Expires at",
+		"file_name": "File name",
+		"format": "Format",
+		"rows": "Rows",
+		"unknown": "Unknown"
+	},
+	"dialog": {
+		"button": "Export",
+		"downloaded": "Download started.",
+		"format": {
+			"csv": "CSV",
+			"xlsx": "XLSX"
+		},
+		"started": "Export queued. You will receive it by email when it is ready."
+	},
+	"download_again": "Download again",
+	"error": {
+		"title": "Export unavailable"
+	},
+	"expired": {
+		"description": "This export is no longer available.",
+		"title": "Export expired"
+	},
+	"failed": {
+		"description": "The export could not be generated.",
+		"title": "Export failed"
+	},
+	"loading": "Loading export...",
+	"page_title": "Export",
+	"refresh": "Refresh",
+	"status": {
+		"completed": "Completed",
+		"expired": "Expired",
+		"failed": "Failed",
+		"pending": "Pending",
+		"running": "Running"
+	},
+	"waiting": {
+		"description": "The export is still being prepared.",
+		"title": "Export in progress"
+	}
+}

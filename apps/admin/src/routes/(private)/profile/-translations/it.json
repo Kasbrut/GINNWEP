@@ -1,0 +1,206 @@
+{
+	"access": {
+		"ability": {
+			"admins_manage": "Gestione admin",
+			"billing_manage": "Gestione fatturazione",
+			"billing_pii_reveal": "Mostra PII fatturazione",
+			"billing_view": "Visualizzazione fatturazione",
+			"notifications_manage": "Gestione notifiche",
+			"users_impersonate": "Impersona utenti",
+			"users_manage": "Gestione utenti"
+		},
+		"copy_user_id": "Copia ID utente",
+		"no_permissions": "Nessun permesso",
+		"permissions": "Permessi",
+		"sign_in_method": "Metodo di accesso",
+		"source": {
+			"email_otp": "Codice email",
+			"invite_accept": "Invito",
+			"magic_link": "Magic link",
+			"oauth": "Accesso social",
+			"passkey": "Passkey",
+			"password": "Password",
+			"password_reset": "Reset password"
+		},
+		"title": "Accesso",
+		"user_id": "ID utente"
+	},
+	"account": {
+		"email_field": {
+			"change_success": "Il tuo indirizzo email è stato aggiornato.",
+			"code_sent_new": "Abbiamo inviato un codice di verifica a {{email}}.",
+			"codes_sent_both": "Abbiamo inviato un codice a {{currentEmail}} e a {{email}}.",
+			"confirm_button": "Conferma cambio email",
+			"current_code_label": "Codice dalla tua email attuale",
+			"new_code_label": "Codice dalla nuova email",
+			"validation": {
+				"invalid": "Inserisci un indirizzo email valido.",
+				"unchanged": "Inserisci un'email diversa da quella attuale."
+			}
+		},
+		"personal_data": {
+			"name_max": "Il nome può contenere al massimo 100 caratteri.",
+			"name_required": "Inserisci il tuo nome.",
+			"title": "Dati personali"
+		},
+		"update_success": "Profilo aggiornato con successo."
+	},
+	"delete_account": {
+		"confirm_button": "Conferma eliminazione",
+		"confirm_prompt": "Stai per eliminare definitivamente il tuo account. L'azione non è reversibile.",
+		"description": "Elimina definitivamente il tuo account e tutti i dati associati. L'azione non è reversibile.",
+		"description_email": "Ti invieremo un'email di conferma. Clicca il link entro 24 ore per eliminare definitivamente l'account.",
+		"description_password": "Inserisci la password attuale per richiedere l'eliminazione. Ti invieremo un'email di conferma; clicca il link entro 24 ore per completare la rimozione.",
+		"email_sent": "Controlla la tua casella per confermare l'eliminazione.",
+		"password_required": "Inserisci la password.",
+		"send_email": "Invia email di conferma",
+		"success": "Account eliminato."
+	},
+	"meta_title": "Profilo | React FE starter",
+	"nav": {
+		"personal": "Dati personali",
+		"security": "Sicurezza",
+		"sessions": "Sessioni"
+	},
+	"security": {
+		"access": {
+			"change_email": "Cambia email",
+			"description": "Aggiorna la password usata per accedere al tuo account.",
+			"error": "Aggiornamento della password non riuscito. Riprova.",
+			"linked_accounts": {
+				"connect": "Collega",
+				"disconnect": "Scollega",
+				"disconnected": "Account scollegato.",
+				"email_label": "Email e password",
+				"empty": "Nessun account collegato.",
+				"error": "Impossibile caricare gli account collegati.",
+				"title": "Metodi di accesso"
+			},
+			"otp_hint": "Ti invieremo un codice via email per autorizzare il cambio password.",
+			"passkeys": {
+				"add": "Aggiungi passkey",
+				"delete": {
+					"confirm": "Elimina",
+					"description": "Non potrai più accedere con \"{{name}}\". L'operazione non è reversibile.",
+					"success": "Passkey eliminata.",
+					"title": "Eliminare la passkey?"
+				},
+				"description": "Accedi senza password usando l'impronta, il volto o il PIN del tuo dispositivo.",
+				"empty": "Non hai ancora aggiunto nessuna passkey.",
+				"enroll": {
+					"description": "Assegna un nome a questa passkey per riconoscerla in seguito, poi segui le istruzioni del dispositivo.",
+					"name_label": "Nome (facoltativo)",
+					"name_placeholder": "es. Touch ID del MacBook",
+					"submit": "Crea passkey",
+					"success": "Passkey aggiunta.",
+					"title": "Aggiungi una passkey"
+				},
+				"error": "Impossibile caricare le tue passkey.",
+				"list": {
+					"created": "Aggiunta il {{date}}",
+					"delete": "Elimina",
+					"device_bound": "Questo dispositivo",
+					"last_used": "Ultimo utilizzo {{date}}",
+					"never_used": "Mai utilizzata",
+					"rename": "Rinomina",
+					"synced": "Sincronizzata"
+				},
+				"rename": {
+					"name_label": "Nome",
+					"name_placeholder": "Nome della passkey",
+					"submit": "Salva",
+					"success": "Passkey rinominata.",
+					"title": "Rinomina passkey"
+				},
+				"title": "Passkey",
+				"unnamed": "Passkey senza nome",
+				"unsupported": "Questo browser non supporta le passkey. Puoi comunque accedere con la password."
+			},
+			"revoke_other_sessions": "Disconnetti dagli altri dispositivi",
+			"submit": "Aggiorna password",
+			"success": "Password aggiornata con successo.",
+			"title": "Accesso",
+			"totp_hint": "Inserisci il codice dell'app di autenticazione per cambiare la password.",
+			"two_factor": {
+				"add_authenticator": "Aggiungi authenticator",
+				"backup_codes_acknowledge": "Ho salvato i codici di recupero",
+				"backup_codes_copied": "Codici di backup copiati.",
+				"backup_codes_copy": "Copia codici",
+				"backup_codes_done": "Fatto",
+				"backup_codes_download": "Scarica .txt",
+				"backup_codes_label": "Salva questi codici di backup — ognuno può essere usato una volta se perdi l'accesso all'app autenticatore.",
+				"backup_codes_title": "Salva i codici di backup",
+				"continue_setup": "Continua",
+				"device_added": "Aggiunto il {{date}}",
+				"device_name_label": "Nome dispositivo (opzionale)",
+				"device_name_placeholder": "es. Telefono personale",
+				"device_removed": "Authenticator rimosso.",
+				"device_saved_inactive": "Salvato il {{date}} - Non usato mentre la 2FA è disattivata",
+				"device_unnamed": "Authenticator",
+				"disable": "Disattiva",
+				"disable_prompt": "Conferma la tua identità per disattivare l'autenticazione a due fattori.",
+				"disable_tab_recovery": "Codice di recupero",
+				"disable_tab_totp": "Authenticator",
+				"disable_title": "Disattiva l'autenticazione a due fattori",
+				"disabled": "Autenticazione a due fattori disattivata.",
+				"dismiss_setup": "Chiudi",
+				"email_code_sent": "Codice di verifica inviato. Controlla la tua casella di posta.",
+				"email_resend_code": "Invia di nuovo il codice",
+				"email_send_code": "Invia codice",
+				"enable": "Attiva 2FA",
+				"enabled": "Autenticazione a due fattori attivata.",
+				"label": "Autenticazione a due fattori",
+				"open_in_authenticator": "Apri nell'app autenticatore",
+				"recovery_code_label": "Codice di recupero",
+				"recovery_code_placeholder": "Inserisci un codice di backup",
+				"regenerate_backup_codes": "Rigenera codici",
+				"remove_device": "Rimuovi",
+				"remove_device_description": "Rimuovi {{name}} dalle tue app authenticator. Questo dispositivo non genererà più codici validi per l'accesso.",
+				"remove_device_title": "Rimuovere l'authenticator?",
+				"saved_authenticators_desc": "Le app salvate restano inattive finché non riattivi la 2FA.",
+				"secret_label": "Non riesci a scansionare? Inserisci questa chiave manualmente:",
+				"set_up": "Configura 2FA",
+				"setup_title": "Configura l'app authenticator",
+				"status_inactive": "Inattivo",
+				"summary_off": "Aggiungi un secondo passaggio all'accesso con un'app authenticator come Google Authenticator, Authy o 1Password.",
+				"summary_on": "Inserirai un codice dalla tua app authenticator a ogni accesso.",
+				"totp_uri_label": "Scansiona questo QR code con l'app autenticatore, oppure aprilo direttamente su questo dispositivo.",
+				"verify": "Verifica",
+				"verify_hint": "Inserisci il codice a 6 cifre dell'app autenticatore per completare l'attivazione della 2FA.",
+				"verify_label": "Codice di verifica"
+			},
+			"use_current_password": "Usa la tua password attuale",
+			"use_email_code": "Non hai una password? Usa un codice via email",
+			"validation": {
+				"current_required": "Inserisci la password attuale.",
+				"max": "La password può contenere al massimo 255 caratteri."
+			}
+		},
+		"email": {
+			"title": "Email"
+		},
+		"password": {
+			"title": "Password"
+		},
+		"sessions": {
+			"current_badge": "Questo dispositivo",
+			"description": "Controlla i dispositivi attualmente connessi al tuo account e revoca quelli che non riconosci.",
+			"empty": "Nessuna sessione attiva trovata.",
+			"error": "Caricamento delle sessioni non riuscito.",
+			"revoke": "Disconnetti",
+			"revoke_confirm": "Disconnettere questo dispositivo?",
+			"revoke_error": "Disconnessione della sessione non riuscita.",
+			"revoke_success": "Dispositivo disconnesso.",
+			"signed_in": "Accesso il {{date}}",
+			"status_expired": "Scaduta",
+			"status_revoked": "Revocata",
+			"title": "Sessioni attive",
+			"unknown_device": "Dispositivo sconosciuto",
+			"unknown_location": "Posizione sconosciuta"
+		}
+	},
+	"settings": {
+		"account_description": "I tuoi dati personali, sicurezza e sessioni attive."
+	},
+	"title": "Profilo"
+}

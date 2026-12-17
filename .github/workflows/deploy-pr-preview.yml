@@ -1,0 +1,111 @@
+name: Deploy PR Preview
+
+on:
+    pull_request:
+        types: [opened, synchronize, reopened, labeled]
+        paths:
+            - 'apps/admin/**'
+            - 'apps/client/**'
+            - 'packages/**'
+            - 'pnpm-lock.yaml'
+            - 'package.json'
+            - 'turbo.json'
+            - '.nvmrc'
+            - '.github/workflows/deploy-pr-preview.yml'
+
+# Cancel an in-progress preview build when a new commit is pushed to the same PR.
+concurrency:
+    group: pr-preview-${{ github.event.pull_request.number }}
+    cancel-in-progress: true
+
+jobs:
+    # Map the `preview:client` / `preview:admin` labels to the apps to preview.
+    # Both labels may be set, building both previews from the same PR.
+    detect:
+        name: Detect preview targets
+        if: github.event.pull_request.draft == false
+        runs-on: ubuntu-latest
+        outputs:
+            apps: ${{ steps.set.outputs.apps }}
+        steps:
+            - name: Compute app matrix from labels
+              id: set
+              env:
+                  LABELS: ${{ toJSON(github.event.pull_request.labels.*.name) }}
+              run: |
+                  apps=()
+                  echo "$LABELS" | grep -q '"preview:client"' && apps+=('"client"')
+                  echo "$LABELS" | grep -q '"preview:admin"' && apps+=('"admin"')
+                  joined=$(IFS=,; echo "${apps[*]}")
+                  echo "apps=[${joined}]" >> "$GITHUB_OUTPUT"
+
+    build:
+        name: Build ${{ matrix.app }}
+        needs: detect
+        if: ${{ needs.detect.outputs.apps != '[]' && needs.detect.outputs.apps != '' }}
+        runs-on: ubuntu-latest
+        strategy:
+            matrix:
+                app: ${{ fromJSON(needs.detect.outputs.apps) }}
+        steps:
+            - uses: actions/checkout@v4
+
+            - name: Setup pnpm
+              uses: pnpm/action-setup@v4
+
+            - name: Setup Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version-file: .nvmrc
+                  cache: pnpm
+
+            - run: pnpm install --frozen-lockfile
+
+            - name: Cache turbo
+              uses: actions/cache@v4
+              with:
+                  path: .turbo
+                  key: ${{ runner.os }}-turbo-${{ matrix.app }}-${{ github.sha }}
+                  restore-keys: |
+                      ${{ runner.os }}-turbo-${{ matrix.app }}-
+
+            - name: Compute short SHA
+              id: sha
+              run: echo "short=${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+
+            # turbo --filter builds only the targeted app; `-- --mode staging`
+            # forwards the vite mode flag to that app's build task.
+            - name: Build
+              run: CI=false NODE_OPTIONS=--max_old_space_size=4096 pnpm exec turbo run build --filter=@repo/${{ matrix.app }} -- --mode staging
+              env:
+                  DEPLOY_ID: ${{ steps.sha.outputs.short }}
+                  VITE_API_ENDPOINT: ${{ matrix.app == 'client' && vars.STAGING_CLIENT_VITE_API_ENDPOINT || vars.STAGING_ADMIN_VITE_API_ENDPOINT }}
+
+            # TanStack Start (SPA mode) emits the static site to
+            # apps/<app>/dist/client with _shell.html as the entry; the static
+            # host serves index.html at the root.
+            - name: Prepare SPA artifact
+              run: cp apps/${{ matrix.app }}/dist/client/_shell.html apps/${{ matrix.app }}/dist/client/index.html
+
+            - uses: actions/upload-artifact@v4
+              with:
+                  name: dist-${{ matrix.app }}
+                  path: ./apps/${{ matrix.app }}/dist/client
+
+    deploy:
+        needs: [detect, build]
+        strategy:
+            matrix:
+                app: ${{ fromJSON(needs.detect.outputs.apps) }}
+        # `path-suffix` gives client/admin distinct preview URLs/S3 prefixes
+        # (without it they'd collide on the same path). Supported since
+        # shared-github-actions#1, live on @v1.
+        uses: humanstech/shared-github-actions/.github/workflows/deploy-pr-preview.yml@v1
+        with:
+            artifact-name: dist-${{ matrix.app }}
+            path-suffix: ${{ matrix.app }}
+        permissions:
+            id-token: write
+            contents: read
+            deployments: write
+            pull-requests: write

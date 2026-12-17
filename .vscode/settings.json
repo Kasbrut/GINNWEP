@@ -1,0 +1,16 @@
+{
+	"npm.packageManager": "pnpm",
+	"editor.formatOnSave": true,
+	"editor.defaultFormatter": "biomejs.biome",
+	"editor.codeActionsOnSave": {
+		"source.organizeImports.biome": "explicit",
+		"source.fixAll": "explicit",
+		"source.fixAll.stylelint": "explicit"
+	},
+	"files.exclude": {
+		"**/.claude/repos/**": true
+	},
+	"search.exclude": {
+		"**/.claude/repos/**": true
+	}
+}

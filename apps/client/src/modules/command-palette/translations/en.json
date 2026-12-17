@@ -1,0 +1,14 @@
+{
+	"action_copy_name": "Copy name",
+	"action_open": "Open",
+	"empty_description": "Try a different search term",
+	"empty_title": "No results",
+	"enter_hint": "to open",
+	"group_conversation": "Conversations",
+	"group_user": "People",
+	"idle_description": "Type to search",
+	"idle_title": "Start searching",
+	"placeholder": "Search…",
+	"shortcut_hint": "⌘K",
+	"trigger_label": "Search"
+}

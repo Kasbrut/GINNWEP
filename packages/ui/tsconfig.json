@@ -1,0 +1,12 @@
+{
+	"extends": "@repo/config/tsconfig.base.json",
+	"compilerOptions": {
+		"paths": {
+			"#ui/*": ["./src/ui/*"],
+			"#components/*": ["./src/components/*"],
+			"#lib/*": ["./src/lib/*"],
+			"#hooks/*": ["./src/hooks/*"]
+		}
+	},
+	"include": ["src"]
+}

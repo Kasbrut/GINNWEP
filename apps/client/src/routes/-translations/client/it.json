@@ -1,0 +1,104 @@
+{
+	"examples": {
+		"async_pickers": {
+			"description": "Varianti di combobox guidate dal server (singola, ricerca, multi-selezione) basate su una infinite query.",
+			"title": "Async picker"
+		},
+		"button_link": {
+			"description": "Link di TanStack Router con stile Button, varianti e supporto disabled.",
+			"title": "Button link"
+		},
+		"color_picker": {
+			"description": "Color picker in OKLCH con palette, slider, contagocce e input di formato.",
+			"title": "Color picker"
+		},
+		"date_input": {
+			"description": "Input data testuale con gestione locale e trigger calendario. Questa demo accetta solo date nel 2026.",
+			"title": "Date input"
+		},
+		"date_picker": {
+			"description": "Date picker Popover/Drawer responsive: singolo, intervallo e multiplo.",
+			"title": "Date picker"
+		},
+		"description": "Galleria demo dei componenti condivisi in src/components.",
+		"drop_zone": {
+			"cancel_upload": "Annulla caricamento",
+			"completed": "Completato",
+			"description": "Drop area per file e card con stati uploading, success ed error.",
+			"remove": "Rimuovi file",
+			"retry_upload": "Riprova caricamento",
+			"title": "Drop zone & file item",
+			"upload_complete_one": "{{count}} file caricato",
+			"upload_complete_other": "{{count}} file caricati",
+			"upload_failed_one": "Caricamento di {{count}} file non riuscito",
+			"upload_failed_other": "Caricamento di {{count}} file non riuscito",
+			"upload_progress": "Avanzamento caricamento di {{name}}"
+		},
+		"filters": {
+			"all": "Tutti",
+			"owner": "Responsabile",
+			"owner_badge": "Responsabile: {{value}}",
+			"owner_placeholder": "Inserisci un responsabile",
+			"status": "Stato",
+			"status_options": {
+				"paused": "In pausa"
+			}
+		},
+		"filters_sidebar": {
+			"description": "Form filtri in uno Sheet con badge applicati, filtri rimovibili, reset e applicazione.",
+			"title": "Sidebar filtri"
+		},
+		"infinite_virtual_list": {
+			"description": "Lista virtualizzata che carica la pagina successiva durante lo scroll.",
+			"title": "Infinite virtual list"
+		},
+		"inline_filters": {
+			"created": "Creato",
+			"description": "Chip filtro compatti per select, data, intervallo, async select e async multi-select.",
+			"due_date": "Scadenza",
+			"reviewers": "Revisori",
+			"search_placeholder": "Cerca opzioni",
+			"title": "Inline filters"
+		},
+		"input_currency": {
+			"description": "Input importo con formattazione locale e selettore di valuta ricercabile.",
+			"title": "Input currency"
+		},
+		"input_password": {
+			"description": "Input password con toggle di visibilità.",
+			"title": "Input password"
+		},
+		"input_phone": {
+			"description": "Input telefono E.164 con selettore di prefisso ricercabile.",
+			"title": "Input phone"
+		},
+		"invalid_value": "{{value}} (non valido)",
+		"list_input_search": {
+			"description": "Input di ricerca debounced legato al search param dell'URL.",
+			"title": "List input search"
+		},
+		"options": "Opzioni",
+		"preview": "Anteprima",
+		"rich_text_editor": {
+			"description": "Editor rich text basato su Plate con toolbar, slash command e mention.",
+			"title": "Rich text editor"
+		},
+		"selected_value": "Selezionato: {{value}}",
+		"title": "Componenti",
+		"virtual_list": {
+			"description": "Lista virtualizzata basata su @tanstack/react-virtual con supporto infinite scroll.",
+			"item_label": "Elemento {{index}}",
+			"title": "Virtual list"
+		},
+		"web_push": {
+			"description": "Opt-in alle notifiche push del browser. Usa VAPID, il service worker in public/web-push-sw.js e la pipeline backend.",
+			"send_test": "Invia notifica di prova",
+			"send_test_disabled_hint": "Attiva le notifiche per inviare un push di prova.",
+			"send_test_error": "Impossibile mostrare la notifica di prova.",
+			"send_test_message": "Notifica di test",
+			"send_test_success": "Notifica di prova attivata.",
+			"send_test_title": "Notifica di prova",
+			"title": "Notifiche push del browser"
+		}
+	}
+}

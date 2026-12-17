@@ -1,0 +1,63 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.4.0/schema.json",
+	"extends": ["ultracite/biome/core", "ultracite/biome/react"],
+	"formatter": {
+		"indentWidth": 4,
+		"indentStyle": "tab"
+	},
+	"javascript": {
+		"formatter": {
+			"semicolons": "asNeeded",
+			"trailingCommas": "none",
+			"quoteStyle": "single",
+			"jsxQuoteStyle": "single"
+		}
+	},
+	"json": {
+		"formatter": {
+			"indentWidth": 4,
+			"indentStyle": "tab"
+		}
+	},
+	"files": {
+		"includes": [
+			"!.claude",
+			"!!**/dist",
+			"!!**/.output",
+			"!!**/.tanstack",
+			"!!**/.turbo",
+			"!!**/node_modules"
+		]
+	},
+	"overrides": [
+		{
+			"includes": ["**/routeTree.gen.ts"],
+			"linter": { "enabled": false },
+			"formatter": { "enabled": false }
+		},
+		{
+			"includes": ["**/routes/**/$*.tsx"],
+			"linter": {
+				"rules": { "style": { "useFilenamingConvention": "off" } }
+			}
+		},
+		{
+			"includes": ["**/components/ui/**", "**/packages/ui/src/ui/**"],
+			"linter": { "enabled": false }
+		},
+		{
+			"includes": [
+				"**/packages/*/src/index.ts",
+				"**/packages/*/src/index.tsx",
+				"**/lib/i18n.tsx",
+				// @repo/sdk re-export facade: deliberate `export *` over the
+				// generated SDK surface so it auto-tracks regeneration.
+				"**/packages/sdk/src/gen.ts",
+				"**/packages/sdk/src/zod.ts",
+				"**/packages/sdk/src/backoffice-abilities.ts",
+				"**/packages/sdk/src/asset-constants.ts"
+			],
+			"linter": { "rules": { "performance": { "noBarrelFile": "off" } } }
+		}
+	]
+}

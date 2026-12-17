@@ -1,0 +1,16 @@
+{
+	"actions": {
+		"impersonate": "Impersona",
+		"open_failed": "Impossibile aprire la scheda di impersonificazione. Controlla il blocco popup e riprova."
+	},
+	"banner_description": "Stai usando il frontoffice come {{user}}.",
+	"banner_title": "Impersonificazione attiva",
+	"exit": "Esci",
+	"landing": {
+		"back_to_login": "Torna al login",
+		"error_title": "Impossibile avviare l'impersonificazione",
+		"invalid": "Apri un nuovo link di impersonificazione dalla console admin.",
+		"loading": "Stiamo aprendo la sessione front-office per questo utente.",
+		"loading_title": "Avvio impersonificazione"
+	}
+}

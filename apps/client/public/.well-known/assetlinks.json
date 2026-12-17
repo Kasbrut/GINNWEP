@@ -1,0 +1,15 @@
+[
+	{
+		"relation": [
+			"delegate_permission/common.handle_all_urls",
+			"delegate_permission/common.get_login_creds"
+		],
+		"target": {
+			"namespace": "android_app",
+			"package_name": "tech.humans.mobiletemplate",
+			"sha256_cert_fingerprints": [
+				"BD:71:C4:6C:A3:09:E1:A0:34:73:38:A7:B3:38:67:54:4F:9C:16:D3:38:CA:C5:71:D5:8C:98:2A:4D:F1:C6:46"
+			]
+		}
+	}
+]

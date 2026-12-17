@@ -1,0 +1,24 @@
+{
+	"home": {
+		"cards": {
+			"admins": {
+				"cta": "Manage admins",
+				"label": "Admins"
+			},
+			"users": {
+				"cta": "Manage users",
+				"label": "Users"
+			}
+		},
+		"meta_title": "Dashboard | React FE starter",
+		"page_title": "Dashboard",
+		"welcome": "Welcome back, {{name}}",
+		"welcome_subtitle": "Here's a quick overview of your workspace."
+	},
+	"profile": {
+		"role_field": {
+			"admin": "Admin",
+			"support": "Support"
+		}
+	}
+}

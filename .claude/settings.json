@@ -1,0 +1,29 @@
+{
+	"permissions": {
+		"deny": [
+			"Edit(**/routeTree.gen.ts)",
+			"Read(./**/routeTree.gen.ts)",
+			"Read(./apps/*/dist/**)",
+			"Read(./apps/*/dist-ssr/**)",
+			"Read(./apps/*/.output/**)",
+			"Read(./apps/*/.turbo/**)",
+			"Read(./packages/*/dist/**)",
+			"Read(./packages/*/.turbo/**)",
+			"Read(./.tanstack/**)",
+			"Read(./pnpm-lock.yaml)"
+		]
+	},
+	"hooks": {
+		"PostToolUse": [
+			{
+				"matcher": "Write|Edit",
+				"hooks": [
+					{
+						"type": "command",
+						"command": "pnpm exec ultracite fix"
+					}
+				]
+			}
+		]
+	}
+}

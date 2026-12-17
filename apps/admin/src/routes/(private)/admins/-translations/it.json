@@ -1,0 +1,92 @@
+{
+	"abilities": {
+		"admins_manage": "Gestisci admin",
+		"billing_manage": "Gestisci fatturazione",
+		"billing_pii_reveal": "Mostra PII fatturazione",
+		"billing_view": "Visualizza fatturazione",
+		"notifications_manage": "Gestisci notifiche",
+		"users_impersonate": "Impersona utenti",
+		"users_manage": "Gestisci utenti"
+	},
+	"actions": {
+		"change_role": "Cambia ruolo",
+		"edit_abilities": "Modifica abilità",
+		"open_menu": "Apri menu azioni",
+		"request_password_reset": "Richiedi reset password",
+		"resend_invite": "Reinvia email di invito"
+	},
+	"change_role": {
+		"description": "Aggiorna il ruolo per {{email}}.",
+		"submit": "Salva ruolo",
+		"success": "Ruolo aggiornato.",
+		"title": "Cambia ruolo amministratore"
+	},
+	"columns": {
+		"abilities": "Abilità",
+		"actions": "Azioni",
+		"id": "ID",
+		"mfa": "2FA",
+		"role": "Ruolo",
+		"status": "Stato"
+	},
+	"delete_admin": {
+		"description": "Elimina definitivamente l'account di {{email}}. Operazione irreversibile.",
+		"success": "Account admin eliminato.",
+		"title": "Elimina account admin"
+	},
+	"edit_abilities": {
+		"description": "Aggiorna le abilità concesse a {{email}}.",
+		"submit": "Salva abilità",
+		"success": "Abilità aggiornate.",
+		"title": "Modifica abilità admin"
+	},
+	"filters": {
+		"field": {
+			"abilities": "Abilità",
+			"role": "Ruolo"
+		}
+	},
+	"invite": {
+		"abilities": "Abilità",
+		"abilities_placeholder": "Seleziona le abilità",
+		"abilities_search_empty": "Nessuna abilità trovata",
+		"button": "Invita admin",
+		"description": "Invia un'email di invito a un nuovo admin.",
+		"email_placeholder": "nome@esempio.it",
+		"error": "Impossibile invitare l'admin.",
+		"name_placeholder": "Nome completo",
+		"role": "Ruolo",
+		"role_placeholder": "Seleziona ruolo",
+		"role_search_empty": "Nessun ruolo trovato",
+		"role_search_placeholder": "Cerca ruolo...",
+		"submit": "Invia invito",
+		"success": "Admin invitato con successo.",
+		"title": "Invita un nuovo admin",
+		"validation": {
+			"abilities_invalid": "Seleziona almeno un'abilità",
+			"email_invalid": "Inserisci un'email valida",
+			"name_invalid": "Il nome è obbligatorio",
+			"role_invalid": "Seleziona un ruolo"
+		}
+	},
+	"meta_title": "Admin | React FE starter",
+	"page_title": "Admin",
+	"request_password_reset": {
+		"confirm": "Invia link di reset",
+		"description": "Invia un link per il reset della password a {{email}}. La password attuale rimane valida finché non ne sceglie una nuova.",
+		"success": "Link di reset password inviato.",
+		"title": "Richiedi reset password"
+	},
+	"resend_invite": {
+		"confirm": "Reinvia invito",
+		"description": "Reinvia l'email di invito a {{email}}. Il link precedente verrà invalidato.",
+		"success": "Invito reinviato.",
+		"title": "Reinvia email di invito"
+	},
+	"search_placeholder": "Cerca admin...",
+	"status": {
+		"active": "Attivo",
+		"disabled": "Disabilitato",
+		"pending": "Invito in sospeso"
+	}
+}

@@ -1,0 +1,10 @@
+<svg width="56" height="56" viewBox="12 2 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="12" y="2" width="56" height="56" rx="17" fill="url(#paint0_linear_auth_logo)"/>
+<path d="M58 30.2303L55.7402 23.1919L45.354 26.5979V12H38.0208V23.0183L24.2673 18.5098L22 25.5406L32.3787 28.9465L23.8782 40.7577L29.8046 45.1076L36.2249 36.1888L44.7329 48L50.6593 43.6576L44.239 34.7388L58 30.2303Z" fill="white"/>
+<defs>
+<linearGradient id="paint0_linear_auth_logo" x1="40" y1="2" x2="40" y2="58" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4437F3"/>
+<stop offset="1" stop-color="#27208D"/>
+</linearGradient>
+</defs>
+</svg>

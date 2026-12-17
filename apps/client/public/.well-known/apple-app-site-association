@@ -1,0 +1,48 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "A6ZGS2D2UY.tech.humans.mobiletemplate",
+          "LDK5LSTZ96.tech.humans.mobiletemplate"
+        ],
+        "components": [
+          {
+            "/": "/verify-email",
+            "comment": "Email verification (query: token, email)"
+          },
+          {
+            "/": "/change-email/confirm-old",
+            "comment": "Email change confirmation from old email (query: token)"
+          },
+          {
+            "/": "/change-email/confirm-new",
+            "comment": "Email change confirmation from new email (query: token)"
+          },
+          {
+            "/": "/reset-password",
+            "comment": "Password reset callback (query: token)"
+          },
+          {
+            "/": "/magic-link",
+            "comment": "Passwordless magic-link sign-in (query: token, callbackURL)"
+          },
+          {
+            "/": "/invite",
+            "comment": "App Sharing"
+          },
+          {
+            "/": "/apple-android/return",
+            "comment": "Apple Sign-In Android deep-link GET (query: ott, state). NB: il POST di Apple arriva su /apple-android/callback, voi 302 -> qui."
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "A6ZGS2D2UY.tech.humans.mobiletemplate",
+      "LDK5LSTZ96.tech.humans.mobiletemplate"
+    ]
+  }
+}

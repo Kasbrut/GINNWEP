@@ -1,0 +1,306 @@
+{
+	"cancel": {
+		"back_to_plans": "Back to plans",
+		"body": "Nothing was charged. The pending order will expire on its own — you can start a new checkout whenever you like.",
+		"title": "Checkout canceled",
+		"view_orders": "View orders"
+	},
+	"catalog": {
+		"buy": "Buy",
+		"change_plan": "Change plan",
+		"current_plan": "Current plan",
+		"empty": "Nothing is available to buy right now.",
+		"interval": {
+			"day": "day",
+			"month": "month",
+			"n_day": "{{count}} days",
+			"n_month": "{{count}} months",
+			"n_week": "{{count}} weeks",
+			"n_year": "{{count}} years",
+			"week": "week",
+			"year": "year"
+		},
+		"manage_subscription": "Manage subscription",
+		"next_image": "Next image",
+		"per_interval": "/ {{interval}}",
+		"plans_description": "Simple, transparent pricing that grows with you. Switch plans or cancel anytime.",
+		"plans_empty": "No subscription plans are available right now.",
+		"plans_heading": "Choose your plan",
+		"plans_title": "Plans",
+		"previous_image": "Previous image",
+		"products_title": "Products",
+		"subscribe": "Subscribe",
+		"vat_note": "+ VAT"
+	},
+	"checkout": {
+		"apply": "Apply",
+		"authenticate": "Authenticate on Stripe",
+		"billing_details": "Billing details",
+		"billing_details_description": "Used to calculate the VAT on your order.",
+		"business": "Business",
+		"card_declined": "Card declined. Try another card or pay on the Stripe page.",
+		"country": "Country",
+		"coupon": "Coupon code",
+		"customer_type": "I am a",
+		"discount": "Discount",
+		"email_unverified": "Verify your email to complete a purchase.",
+		"errors": {
+			"country_required": "Select your country.",
+			"vat_required": "Enter your VAT number."
+		},
+		"hosted_note": "You'll complete the payment on the secure Stripe page.",
+		"individual": "Individual",
+		"manage_cards": "Manage cards",
+		"new_card": "New card — Stripe page",
+		"order_summary": "Order summary",
+		"pay": "Pay {{total}}",
+		"pay_loading": "Calculating…",
+		"pay_saved": "Pay {{total}} with saved card",
+		"pay_unavailable": "Payment unavailable",
+		"payment_description": "All transactions are secure and encrypted.",
+		"payment_method": "Payment method",
+		"qty": "Qty {{count}}",
+		"quote_error": "We couldn't calculate the total. Adjust your details and try again.",
+		"requires_action": "This card requires authentication (3DS). Complete the payment on the Stripe page.",
+		"subtotal": "Subtotal",
+		"title": "Checkout",
+		"total": "Total",
+		"vat": "VAT",
+		"vat_id": "VAT number",
+		"vat_rate": "VAT ({{rate}}%)",
+		"verify_email": "Verify email",
+		"vies": {
+			"not_applicable": "",
+			"not_validated": "Full VAT applied.",
+			"validated": "Reverse charge applied (no VAT)."
+		},
+		"vies_reasons": {
+			"invalid": "The VAT number looks invalid — fix it to apply the reverse charge.",
+			"unavailable": "VIES is unreachable right now — try again later.",
+			"unconfigured": "VAT validation is not enabled — full VAT applied."
+		}
+	},
+	"documents": {
+		"credit_note": "Credit note",
+		"receipt": "Receipt",
+		"title": "Documents"
+	},
+	"errors": {
+		"generic": "Something went wrong with billing. Please try again."
+	},
+	"features": {
+		"state": {
+			"active": "Active",
+			"canceled": "Canceled",
+			"finalizing": "Finalizing…",
+			"none": "No access",
+			"past_due": "Payment needed"
+		}
+	},
+	"fiscal": {
+		"address": "Billing address",
+		"address_city": "City",
+		"address_line1": "Address line 1",
+		"address_line2": "Address line 2",
+		"address_postal_code": "Postal code",
+		"address_region": "Region",
+		"billing_email": "Billing email",
+		"download_data": "Download my data",
+		"downloading": "Downloading…",
+		"empty": "No fiscal profile yet. Complete a checkout to set up your billing details.",
+		"errors": {
+			"customer_type_required": "Select whether you are an individual or a business.",
+			"email_invalid": "Enter a valid email address."
+		},
+		"impact_subtitle": "Your active subscriptions would be affected. Tax treatment: {{tax}}.",
+		"legal_name": "Legal name",
+		"preview": "Renewal impact preview",
+		"previewing": "Calculating impact…",
+		"save": "Save",
+		"saving": "Saving…",
+		"tax_behavior": {
+			"exclusive": "VAT applied",
+			"inclusive": "VAT included",
+			"not_applicable": "No VAT",
+			"reverse_charge": "Reverse charge (no VAT)"
+		},
+		"title": "Fiscal profile",
+		"unknown_subscription": "Subscription"
+	},
+	"history": {
+		"date": "Date",
+		"description": "Description",
+		"empty": "No billing history yet.",
+		"status": "Status",
+		"title": "Billing history",
+		"total": "Total"
+	},
+	"nav_label": "Billing",
+	"orders": {
+		"detail": {
+			"coupon": "Coupon {{code}}",
+			"discount": "Discount",
+			"disputed": "This order is under dispute — access is on hold.",
+			"line_qty": "Qty",
+			"lines_title": "Order lines",
+			"not_found": "Order not found.",
+			"paid_at_label": "Paid on",
+			"placed_at": "Placed on {{date}}",
+			"refunded": "This order was refunded — access is on hold.",
+			"subtotal": "Subtotal",
+			"summary": "Summary",
+			"tax": "Tax",
+			"title": "Order {{ref}}",
+			"total": "Total"
+		},
+		"ref": "Ref: {{ref}}",
+		"status": {
+			"canceled": "Canceled",
+			"disputed": "Disputed",
+			"expired": "Expired",
+			"paid": "Paid",
+			"pending": "Pending",
+			"refunded": "Refunded"
+		}
+	},
+	"payment_methods": {
+		"add": "Add card",
+		"adding": "Adding…",
+		"default_badge": "Default",
+		"delete": "Delete",
+		"delete_body": "This card will be removed from your account.",
+		"delete_body_in_use": "This card backs active renewals. Deleting it will disable auto-renewal on those subscriptions. Access continues until each period ends.",
+		"delete_confirm": "Yes, delete",
+		"delete_confirm_disable_renewals": "Delete and disable renewals",
+		"delete_title": "Delete payment method?",
+		"deleting": "Deleting…",
+		"empty": "No saved payment methods.",
+		"exp": "Expires {{month}}/{{year}}",
+		"set_default": "Set as default",
+		"setting_default": "Setting…",
+		"status": {
+			"active": "Active",
+			"detached": "Detached",
+			"expired": "Expired",
+			"redacted": "Redacted",
+			"suspended": "Suspended"
+		},
+		"title": "Payment methods"
+	},
+	"paywall": {
+		"finalizing": "Activating your access…",
+		"title": "This feature requires a purchase"
+	},
+	"receipts": {
+		"delivery_status": {
+			"failed": "Failed",
+			"not_sent": "Not sent",
+			"queued": "Queued",
+			"sent": "Sent"
+		},
+		"detail": {
+			"coupon": "Coupon {{code}}",
+			"delivery": "Delivery",
+			"delivery_section": "Delivery",
+			"discount": "Discount",
+			"issued_at_label": "Issued on",
+			"not_found": "Receipt not found.",
+			"subtotal": "Subtotal",
+			"summary": "Summary",
+			"tax": "Tax",
+			"title": "Receipt {{ref}}",
+			"total": "Total"
+		},
+		"kind": {
+			"payment": "Payment",
+			"refund": "Refund"
+		},
+		"ref": "Ref: {{ref}}"
+	},
+	"return": {
+		"back_to_features": "Go to my features",
+		"expired_body": "The payment window lapsed without payment. You can start a new checkout.",
+		"expired_title": "Checkout expired",
+		"failed_body": "Check your orders or try the purchase again.",
+		"failed_title": "We couldn't confirm this order",
+		"finalizing_body": "We're confirming your payment. This can take a moment — no need to pay again.",
+		"finalizing_title": "Finishing your purchase…",
+		"frozen_body": "This order was refunded or disputed, so access is paused.",
+		"frozen_title": "Access on hold",
+		"go_to_payment_methods": "Go to payment methods",
+		"missing_body": "We couldn't match this return to a checkout on this device.",
+		"missing_title": "Nothing to show here",
+		"paid_body": "Your access is now active.",
+		"paid_title": "Purchase complete",
+		"setup_body": "We're confirming your payment method. It will appear once the provider confirms it.",
+		"setup_title": "Saving your card…"
+	},
+	"settings": {
+		"billing_details_description": "Your fiscal details, billing address and data export.",
+		"description": "Manage your payment methods and billing details.",
+		"features_description": "What your purchases and subscriptions unlock.",
+		"features_empty": "No features unlocked yet.",
+		"features_title": "My features",
+		"nav_label": "Settings",
+		"payment_methods_description": "View and update your saved cards.",
+		"title": "Billing"
+	},
+	"subscriptions": {
+		"browse_plans": "Browse plans",
+		"cadence": "Every {{interval}}",
+		"detail": {
+			"accept_renewal": "Accept new total ({{total}})",
+			"access": "Access",
+			"actions": "Actions",
+			"auto_renew_off": "Auto-renewal is off. Access continues until {{date}}.",
+			"cadence": "Billing cadence",
+			"cancel": "Cancel subscription",
+			"cancel_body": "Your access will continue until the end of the current period.",
+			"cancel_confirm": "Yes, cancel",
+			"cancel_scheduled_body": "The scheduled plan change will be removed and your current plan keeps running.",
+			"cancel_scheduled_change": "Cancel scheduled change",
+			"cancel_scheduled_confirm": "Yes, cancel the change",
+			"cancel_scheduled_title": "Cancel scheduled change?",
+			"cancel_title": "Cancel subscription?",
+			"canceling": "Canceling…",
+			"change_plan": "Change plan",
+			"current_period": "Current period",
+			"downgrade_body": "Your plan will switch on {{date}}. New recurring total: {{total}}.",
+			"downgrade_confirm": "Schedule downgrade",
+			"downgrade_to_title": "Downgrade to {{name}}",
+			"fix_fiscal": "Update fiscal profile",
+			"held_renewal_body": "A tax re-check has held your next renewal. Accept the new total or update your fiscal profile.",
+			"held_renewal_title": "Renewal on hold",
+			"info": "Details",
+			"next_renewal": "Next renewal",
+			"not_found": "Subscription not found.",
+			"resume": "Resume subscription",
+			"resuming": "Resuming…",
+			"scheduled_change": "Plan change scheduled for {{date}}.",
+			"scheduling": "Scheduling…",
+			"unknown": "Unknown",
+			"upgrade_confirm": "Confirm upgrade",
+			"upgrade_due_today": "Due today: {{total}}",
+			"upgrade_failed": "The card was declined. Try another payment method.",
+			"upgrade_new_recurring": "New recurring total: {{total}}",
+			"upgrade_requires_action": "Your card needs authentication. Nothing was charged.",
+			"upgrade_success": "Plan upgraded.",
+			"upgrade_title": "Upgrade to {{name}}",
+			"upgrading": "Upgrading…"
+		},
+		"empty": "You have no subscriptions yet.",
+		"manage": "Manage",
+		"price_label": "Price",
+		"price_per_interval": "{{price}} / {{interval}}",
+		"renews_at": "Renews {{date}}",
+		"status": {
+			"canceled": "Canceled",
+			"failed": "Failed",
+			"processing": "Processing",
+			"scheduled": "Active",
+			"skipped": "Skipped",
+			"succeeded": "Completed"
+		},
+		"title": "Subscriptions"
+	}
+}

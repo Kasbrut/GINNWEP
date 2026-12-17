@@ -1,0 +1,151 @@
+{
+	"actions": {
+		"ban": "Ban user",
+		"delete": "Delete account",
+		"impersonate": "Impersonate",
+		"open_failed": "Could not open a new tab. Allow pop-ups and try again.",
+		"open_menu": "Open actions menu",
+		"unban": "Unban user",
+		"view_detail": "View details"
+	},
+	"ban_user": {
+		"cancel": "Cancel",
+		"confirm": "Ban user",
+		"description": "Ban {{email}} and revoke all active sessions. Add an expiry date to make the ban temporary.",
+		"expires_at": "Ban until",
+		"expires_at_placeholder": "Pick a date",
+		"reason": "Reason",
+		"reason_placeholder": "Optional reason",
+		"success": "User banned.",
+		"title": "Ban user"
+	},
+	"columns": {
+		"actions": "Actions",
+		"ban_expires": "Banned until",
+		"ban_permanent": "Permanent ban",
+		"ban_reason": "Ban reason",
+		"ban_temporary": "Temporary ban",
+		"email_verified": "Email verified",
+		"id": "ID",
+		"linked_providers": "Linked providers",
+		"mfa": "2FA",
+		"no_ban_reason": "No reason",
+		"signup_source": "Signup source",
+		"status": "Status"
+	},
+	"delete_user": {
+		"cancel": "Cancel",
+		"confirm": "Delete account",
+		"description": "Permanently close {{email}}. The user can no longer sign in, all active sessions end immediately, and the linked email, passkey and social identities are freed for reuse. This cannot be undone.",
+		"reason": "Reason",
+		"reason_placeholder": "Why is this account being deleted?",
+		"request_reference": "Request reference (optional)",
+		"request_reference_placeholder": "Support ticket or data-request id",
+		"success": "Account deleted.",
+		"title": "Delete account",
+		"validation": {
+			"reason_required": "A reason is required.",
+			"reason_too_long": "The reason must be at most 500 characters.",
+			"reference_too_long": "The reference must be at most 200 characters."
+		}
+	},
+	"detail": {
+		"account": {
+			"title": "Account"
+		},
+		"breadcrumb": "User detail",
+		"chat": {
+			"conversations": "Conversations",
+			"messages_sent": "Messages sent",
+			"title": "Chat activity"
+		},
+		"notifications": {
+			"channel_fcm": "Push (FCM)",
+			"channel_web_push": "Web Push",
+			"title": "Notification preferences",
+			"type": "Type",
+			"types": {
+				"announcement": "Announcements",
+				"referral_completed": "Referral completed"
+			}
+		},
+		"push": {
+			"fcm_tokens": "FCM tokens",
+			"title": "Push registrations",
+			"web_push": "Web Push subscriptions"
+		},
+		"security": {
+			"mfa": "Two-factor",
+			"passkeys": "Passkeys",
+			"recovery_codes": "Recovery codes left",
+			"social_accounts": "Linked social accounts",
+			"title": "Security",
+			"totp_devices": "TOTP devices"
+		},
+		"sessions": {
+			"columns": {
+				"device": "Device",
+				"expires_at": "Expires",
+				"ip": "IP address",
+				"last_activity": "Last activity",
+				"location": "Location",
+				"source": "Created via",
+				"status": "Status"
+			},
+			"empty": "No sessions found.",
+			"impersonated": "Impersonated",
+			"source": {
+				"anonymous": "Anonymous",
+				"email_otp": "Email OTP",
+				"impersonate": "Impersonation",
+				"magic_link": "Magic link",
+				"oauth": "Social",
+				"passkey": "Passkey",
+				"password": "Password",
+				"password_reset": "Password reset"
+			},
+			"status": {
+				"active": "Active",
+				"expired": "Expired",
+				"revoked": "Revoked"
+			},
+			"title": "Sessions",
+			"unknown_device": "Unknown device",
+			"unknown_location": "Unknown location"
+		},
+		"unknown_user": "User",
+		"user_id": "User ID"
+	},
+	"filters": {
+		"field": {
+			"created_at": "Created at",
+			"mfa": "2FA",
+			"status": "Status",
+			"verified": "Email verified"
+		}
+	},
+	"meta_title": "Users | React FE starter",
+	"page_title": "Users",
+	"providers": {
+		"apple": "Apple",
+		"google": "Google",
+		"x": "X"
+	},
+	"search_placeholder": "Search user...",
+	"signup_source": {
+		"anonymous": "Guest",
+		"apple": "Apple",
+		"email": "Email",
+		"google": "Google",
+		"passkey": "Passkey",
+		"x": "X"
+	},
+	"table_placeholder": "Table content goes here",
+	"unban_user": {
+		"cancel": "Cancel",
+		"confirm": "Unban user",
+		"description": "Lift the ban for {{email}}.",
+		"success": "User unbanned.",
+		"title": "Unban user"
+	}
+}

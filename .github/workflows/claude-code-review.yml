@@ -1,0 +1,87 @@
+name: Claude Code Review
+
+on:
+  issue_comment:
+    types: [created]
+
+# Cancel an in-progress review if a new `/code-review` is requested on the same PR.
+concurrency:
+  group: claude-review-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  claude-review:
+    # On-demand only: run when someone comments `/code-review` on a pull request.
+    # Each review must be requested explicitly; new commits do NOT re-trigger it.
+    if: |
+      github.event.issue.pull_request &&
+      contains(github.event.comment.body, '/code-review')
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: read
+      id-token: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Run Claude Code Review
+        id: claude-review
+        uses: anthropics/claude-code-action@v1
+        with:
+          additional_permissions: |
+            actions: read
+
+          # Enable progress tracking
+          track_progress: true
+          claude_args: |
+            --model claude-opus-4-6
+            --allowedTools "mcp__github_inline_comment__create_inline_comment,Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*),Bash(gh pr review:*)"
+          prompt: |
+            /code-review:code-review ${{ github.repository }}/pull/${{ github.event.issue.number }}
+
+            REPO: ${{ github.repository }}
+            PR NUMBER: ${{ github.event.issue.number }}
+
+            <role>
+            You are a senior software engineer performing a focused code review.
+            Your only goal is to catch real problems — not to teach, not to improve style.
+            Biome already handles formatting. CLAUDE.md defines project conventions.
+            </role>
+
+            <task>
+            Review PR #${{ github.event.issue.number }} in ${{ github.repository }}.
+            Read CLAUDE.md before starting — it is the source of truth for this codebase.
+            </task>
+
+            <what_to_flag>
+            Only comment on:
+            - Bugs or logic errors
+            - Security vulnerabilities (XSS, injection, data exposure)
+            - Performance problems (memory leaks, unnecessary re-renders, N+1 queries)
+            - Breaking changes or regressions
+            - Missing error handling on external boundaries (API calls, user input)
+            - Clear violations of CLAUDE.md conventions
+            </what_to_flag>
+
+            <what_to_ignore>
+            - Formatting, spacing, import order (Biome handles this)
+            - Naming opinions or stylistic preferences
+            - Refactors, renames, or "nice to haves"
+            - TODOs or missing tests (unless a change clearly breaks existing behavior)
+            - Overly defensive patterns (unnecessary null checks on trusted internal data)
+            </what_to_ignore>
+
+            <rules>
+            - Use inline comments on the exact line/hunk. Add a top-level summary only if strictly necessary (max 3 lines).
+            - Each comment must state the problem and, when possible, suggest a concrete fix.
+            - If a problem is uncertain or could be intentional, skip it — do not ask questions.
+            - If no real issues are found, do NOT leave any comment.
+            - Never approve or request changes — only comment on problems.
+            </rules>

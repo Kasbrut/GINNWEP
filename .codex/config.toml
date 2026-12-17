@@ -1,0 +1,19 @@
+default_permissions = "workspace-guarded"
+
+[permissions.workspace-guarded]
+extends = ":workspace"
+
+# Mirrors the deny list in .claude/settings.json, which splits Edit from Read;
+# a Codex deny covers both, so one entry per path is enough. Generated output
+# and the lockfile are the largest files here and nothing good comes of reading
+# them into context.
+[permissions.workspace-guarded.filesystem.":workspace_roots"]
+"**/routeTree.gen.ts" = "deny"
+"apps/*/dist/**" = "deny"
+"apps/*/dist-ssr/**" = "deny"
+"apps/*/.output/**" = "deny"
+"apps/*/.turbo/**" = "deny"
+"packages/*/dist/**" = "deny"
+"packages/*/.turbo/**" = "deny"
+".tanstack/**" = "deny"
+"pnpm-lock.yaml" = "deny"

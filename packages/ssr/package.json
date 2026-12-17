@@ -1,0 +1,22 @@
+{
+	"name": "@repo/ssr",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"sideEffects": false,
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"scripts": {
+		"types": "tsc --noEmit"
+	},
+	"dependencies": {
+		"@repo/i18n": "workspace:*",
+		"@repo/sdk": "workspace:*",
+		"@repo/ui": "workspace:*"
+	},
+	"devDependencies": {
+		"@repo/config": "workspace:*",
+		"vite": "catalog:"
+	}
+}

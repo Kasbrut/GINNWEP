@@ -1,0 +1,151 @@
+{
+	"actions": {
+		"ban": "Banna utente",
+		"delete": "Elimina account",
+		"impersonate": "Impersona",
+		"open_failed": "Impossibile aprire una nuova scheda. Consenti i pop-up e riprova.",
+		"open_menu": "Apri menu azioni",
+		"unban": "Sbanna utente",
+		"view_detail": "Vedi dettaglio"
+	},
+	"ban_user": {
+		"cancel": "Annulla",
+		"confirm": "Banna utente",
+		"description": "Banna {{email}} e revoca tutte le sessioni attive. Aggiungi una data di scadenza per rendere il ban temporaneo.",
+		"expires_at": "Banna fino al",
+		"expires_at_placeholder": "Seleziona una data",
+		"reason": "Motivo",
+		"reason_placeholder": "Motivo opzionale",
+		"success": "Utente bannato.",
+		"title": "Banna utente"
+	},
+	"columns": {
+		"actions": "Azioni",
+		"ban_expires": "Bannato fino a",
+		"ban_permanent": "Ban permanente",
+		"ban_reason": "Motivo ban",
+		"ban_temporary": "Ban temporaneo",
+		"email_verified": "Email verificata",
+		"id": "ID",
+		"linked_providers": "Provider collegati",
+		"mfa": "2FA",
+		"no_ban_reason": "Nessun motivo",
+		"signup_source": "Origine registrazione",
+		"status": "Stato"
+	},
+	"delete_user": {
+		"cancel": "Annulla",
+		"confirm": "Elimina account",
+		"description": "Chiudi definitivamente {{email}}. L'utente non potrà più accedere, tutte le sessioni attive vengono terminate immediatamente e l'email, la passkey e le identità social collegate vengono liberate per il riutilizzo. L'operazione è irreversibile.",
+		"reason": "Motivazione",
+		"reason_placeholder": "Perché questo account viene eliminato?",
+		"request_reference": "Riferimento richiesta (opzionale)",
+		"request_reference_placeholder": "ID ticket di supporto o richiesta dati",
+		"success": "Account eliminato.",
+		"title": "Elimina account",
+		"validation": {
+			"reason_required": "La motivazione è obbligatoria.",
+			"reason_too_long": "La motivazione può contenere al massimo 500 caratteri.",
+			"reference_too_long": "Il riferimento può contenere al massimo 200 caratteri."
+		}
+	},
+	"detail": {
+		"account": {
+			"title": "Account"
+		},
+		"breadcrumb": "Dettaglio utente",
+		"chat": {
+			"conversations": "Conversazioni",
+			"messages_sent": "Messaggi inviati",
+			"title": "Attività chat"
+		},
+		"notifications": {
+			"channel_fcm": "Push (FCM)",
+			"channel_web_push": "Web Push",
+			"title": "Preferenze di notifica",
+			"type": "Tipo",
+			"types": {
+				"announcement": "Annunci",
+				"referral_completed": "Referral completato"
+			}
+		},
+		"push": {
+			"fcm_tokens": "Token FCM",
+			"title": "Registrazioni push",
+			"web_push": "Iscrizioni Web Push"
+		},
+		"security": {
+			"mfa": "Due fattori",
+			"passkeys": "Passkey",
+			"recovery_codes": "Codici di recupero rimasti",
+			"social_accounts": "Account social collegati",
+			"title": "Sicurezza",
+			"totp_devices": "Dispositivi TOTP"
+		},
+		"sessions": {
+			"columns": {
+				"device": "Dispositivo",
+				"expires_at": "Scadenza",
+				"ip": "Indirizzo IP",
+				"last_activity": "Ultima attività",
+				"location": "Posizione",
+				"source": "Creata con",
+				"status": "Stato"
+			},
+			"empty": "Nessuna sessione trovata.",
+			"impersonated": "Impersonata",
+			"source": {
+				"anonymous": "Anonimo",
+				"email_otp": "OTP email",
+				"impersonate": "Impersonificazione",
+				"magic_link": "Magic link",
+				"oauth": "Social",
+				"passkey": "Passkey",
+				"password": "Password",
+				"password_reset": "Reset password"
+			},
+			"status": {
+				"active": "Attiva",
+				"expired": "Scaduta",
+				"revoked": "Revocata"
+			},
+			"title": "Sessioni",
+			"unknown_device": "Dispositivo sconosciuto",
+			"unknown_location": "Posizione sconosciuta"
+		},
+		"unknown_user": "Utente",
+		"user_id": "ID utente"
+	},
+	"filters": {
+		"field": {
+			"created_at": "Data di creazione",
+			"mfa": "2FA",
+			"status": "Stato",
+			"verified": "Email verificata"
+		}
+	},
+	"meta_title": "Utenti | React FE starter",
+	"page_title": "Utenti",
+	"providers": {
+		"apple": "Apple",
+		"google": "Google",
+		"x": "X"
+	},
+	"search_placeholder": "Cerca utente...",
+	"signup_source": {
+		"anonymous": "Ospite",
+		"apple": "Apple",
+		"email": "Email",
+		"google": "Google",
+		"passkey": "Passkey",
+		"x": "X"
+	},
+	"table_placeholder": "Contenuto della tabella",
+	"unban_user": {
+		"cancel": "Annulla",
+		"confirm": "Sbanna utente",
+		"description": "Rimuovi il ban per {{email}}.",
+		"success": "Utente sbannato.",
+		"title": "Sbanna utente"
+	}
+}
