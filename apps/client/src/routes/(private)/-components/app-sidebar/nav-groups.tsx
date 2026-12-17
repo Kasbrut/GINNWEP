@@ -79,7 +79,7 @@ function NavGroups() {
 				{
 					icon: <House />,
 					label: t('common:app_sidebar.menu.home'),
-					to: '/',
+					to: '/examples',
 					exact: true
 				},
 				{

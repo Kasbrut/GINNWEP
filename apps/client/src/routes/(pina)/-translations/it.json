@@ -1,0 +1,28 @@
+{
+	"choose": {
+		"intro": "84 anni, un fidanzato di 32, cinque medicine. E tre nipoti che dovrebbero ricordarsele.",
+		"question": "Chi è di turno?",
+		"title": "Le medicine di nonna Pina"
+	},
+	"dose": {
+		"change_grandchild": "Cambia nipote",
+		"late": "Lo Xanax delle 14:00 è in ritardo di un'ora. La nonna dice che sta benissimo.",
+		"title": "{{name}}, tocca a te"
+	},
+	"grandchildren": {
+		"anna": "Ha creato il gruppo WhatsApp",
+		"luca": "«Ma non gliel'avevi data tu?»",
+		"paolo": "Ha visualizzato alle 9:12"
+	},
+	"hands": {
+		"label": "Di chi sono queste mani?",
+		"nobody": "«Nessuno, tesoro. È il vento.»",
+		"who": "«Nonna, chi c'è dietro di te?»",
+		"wind": "«Il vento ha 32 anni.»"
+	},
+	"nonna_alt": "Nonna Pina a braccia aperte sulla prua di una nave da crociera. Due mani misteriose la tengono per i fianchi.",
+	"reset": {
+		"action": "Ripristina dati di prova",
+		"done": "Tutto come prima. Anche il fidanzato."
+	}
+}

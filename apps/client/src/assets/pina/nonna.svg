@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<style>
+.nonna{animation:sway 5s ease-in-out infinite alternate;transform-origin:200px 300px}
+.scarf{animation:flap 1.6s ease-in-out infinite alternate;transform-origin:222px 148px}
+@keyframes sway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+@keyframes flap{from{transform:rotate(-5deg)}to{transform:rotate(6deg) scaleX(1.06)}}
+@media(prefers-reduced-motion:reduce){.nonna,.scarf{animation:none}}
+</style>
+<g class="nonna">
+<!-- someone behind her: never a face -->
+<path
+d="M140 172q60-34 120 0l12 130H128z"
+fill="#f0609a"
+/>
+<path
+d="M232 70q34-34 44-8 -4-2-9 1 12 8 2 24 -12 14-30 12z"
+fill="#e79a1c"
+/>
+<!-- scarf -->
+<path
+class="scarf"
+d="M214 140q40-26 74 0t84-10q-14 18-4 40 -44 14-82-6t-72 0z"
+fill="#e2371f"
+/>
+<!-- arms -->
+<g fill="none" stroke-linecap="round">
+<path
+d="M172 172Q100 168 44 128M228 172Q300 168 356 128"
+stroke="#f3bd98"
+stroke-width="24"
+/>
+<path
+d="M172 174Q126 172 92 156M228 174Q274 172 308 156"
+stroke="#0fa3a3"
+stroke-width="38"
+/>
+<path
+d="M42 126L22 112M40 124L30 98M44 124L46 98M358 126L378 112M360 124L370 98M356 124L354 98"
+stroke="#f3bd98"
+stroke-width="9"
+/>
+</g>
+<!-- dress -->
+<path
+d="M164 156q36-14 72 0 16 34 12 74l12 72H140l12-72q-4-40 12-74z"
+fill="#0fa3a3"
+/>
+<path
+d="M214 152q12 0 22 4 16 34 12 74l12 72h-36q10-80-10-150z"
+fill="#0b8383"
+/>
+<path d="M184 128h32v26q-16 14-32 0z" fill="#e0a47e" />
+<!-- hair and head -->
+<g fill="#fffdf6">
+<circle cx="200" cy="30" r="22" />
+<circle cx="164" cy="72" r="25" />
+<circle cx="236" cy="72" r="25" />
+<circle cx="176" cy="52" r="26" />
+<circle cx="224" cy="52" r="26" />
+<circle cx="160" cy="98" r="17" />
+<circle cx="240" cy="98" r="17" />
+</g>
+<path
+d="M188 20q14-10 24 2M170 44q14-12 26-4"
+fill="none"
+stroke="#d9d5c8"
+stroke-width="3"
+stroke-linecap="round"
+/>
+<ellipse
+cx="200"
+cy="98"
+rx="38"
+ry="44"
+fill="#f3bd98"
+/>
+<path
+d="M164 80q10-26 36-24 26-2 36 24-18-14-36-12-18-2-36 12z"
+fill="#fffdf6"
+/>
+<!-- cruise sunglasses -->
+<path
+d="M157 80l40 4q2 28-17 28-20 0-23-32zM243 80l-40 4q-2 28 17 28 20 0 23-32z"
+fill="#14193a"
+/>
+<path d="M190 84h20v6h-20z" fill="#14193a" />
+<path
+d="M167 88l10 1-7 12zM213 89l10-1-9 13z"
+fill="#8fd8ea"
+/>
+<path
+d="M197 108q-4 8 4 8"
+fill="none"
+stroke="#c98560"
+stroke-width="3"
+stroke-linecap="round"
+/>
+<path
+d="M180 120q20 8 40 0-4 18-20 18t-20-18z"
+fill="#b92513"
+/>
+<path d="M186 123q14 5 28 0l-2 5h-24z" fill="#fffdf6" />
+<g fill="#ffd02e">
+<circle cx="160" cy="120" r="6" />
+<circle cx="240" cy="120" r="6" />
+</g>
+<g fill="#fffdf6">
+<circle cx="172" cy="156" r="5" />
+<circle cx="180" cy="163" r="5" />
+<circle cx="190" cy="168" r="5" />
+<circle cx="200" cy="170" r="5" />
+<circle cx="210" cy="168" r="5" />
+<circle cx="220" cy="163" r="5" />
+<circle cx="228" cy="156" r="5" />
+</g>
+<!-- the hands -->
+<g>
+<g
+fill="none"
+stroke="#c97c4b"
+stroke-width="10"
+stroke-linecap="round"
+>
+<path
+d="M146 218l26 2M144 228l30 2M145 238l27 1M254 218l-26 2M256 228l-30 2M255 238l-27 1"
+/>
+</g>
+<path
+d="M228 225l8-1"
+stroke="#ffd02e"
+stroke-width="4"
+/>
+</g>
+</g>
+</svg>

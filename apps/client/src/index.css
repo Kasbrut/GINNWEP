@@ -17,6 +17,8 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/inter";
+@import "@fontsource-variable/rubik";
+@import "@fontsource/bowlby-one";
 
 @source "../../../packages/ui/src";
 
@@ -63,6 +65,37 @@
 	--radius-2xl: calc(var(--radius) * 1.8);
 	--radius-3xl: calc(var(--radius) * 2.2);
 	--radius-4xl: calc(var(--radius) * 2.6);
+
+	/* Poster look of the (pina) routes: one fixed palette in both themes. */
+	--font-poster: "Rubik Variable", sans-serif;
+	--font-poster-title: "Bowlby One", Impact, sans-serif;
+	--color-poster-sky: #ffd02e;
+	--color-poster-hull: #e2371f;
+	--color-poster-hull-shade: #b92513;
+	--color-poster-sea: #1440a8;
+	--color-poster-teal: #0fa3a3;
+	--color-poster-glass: #8fd8ea;
+	--color-poster-foam: #fffdf6;
+	--color-poster-ink: #14193a;
+	--animate-drift: drift 4s ease-in-out infinite alternate;
+	--animate-porthole: porthole 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+
+	@keyframes drift {
+		from {
+			transform: translateX(-24px);
+		}
+		to {
+			transform: translateX(24px);
+		}
+	}
+	@keyframes porthole {
+		from {
+			clip-path: circle(50px at 50% 70%);
+		}
+		to {
+			clip-path: circle(150% at 50% 70%);
+		}
+	}
 }
 
 :root {

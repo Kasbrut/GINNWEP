@@ -1,0 +1,28 @@
+{
+	"choose": {
+		"intro": "84 years old, a 32-year-old boyfriend, five medicines. And three grandchildren who should remember them.",
+		"question": "Who's on duty?",
+		"title": "Grandma Pina's medicines"
+	},
+	"dose": {
+		"change_grandchild": "Change grandchild",
+		"late": "The 2 pm Xanax is an hour late. Grandma says she feels great.",
+		"title": "{{name}}, you're up"
+	},
+	"grandchildren": {
+		"anna": "Started the WhatsApp group",
+		"luca": "“Didn't you give it to her?”",
+		"paolo": "Read it at 9:12"
+	},
+	"hands": {
+		"label": "Whose hands are these?",
+		"nobody": "“Nobody, dear. It's the wind.”",
+		"who": "“Grandma, who's that behind you?”",
+		"wind": "“The wind is 32 years old.”"
+	},
+	"nonna_alt": "Grandma Pina at the bow of a cruise ship, arms spread wide. Two mysterious hands hold her by the waist.",
+	"reset": {
+		"action": "Restore sample data",
+		"done": "Everything as before. Boyfriend included."
+	}
+}

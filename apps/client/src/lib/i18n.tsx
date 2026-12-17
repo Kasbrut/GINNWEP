@@ -6,6 +6,7 @@ import { impersonationTranslations } from '@/modules/impersonation/translations/
 import { webPushTranslations } from '@/modules/web-push/translations/web-push-translations'
 import { clientTranslations } from '@/routes/-translations/client/client-translations'
 import { authTranslations } from '@/routes/(auth)/-translations/auth-translations'
+import { pinaTranslations } from '@/routes/(pina)/-translations/pina-translations'
 import { chatbotTranslations } from '@/routes/(private)/chatbot/-translations/chatbot-translations'
 import { commonTranslations } from '@/translations/common-translations'
 
@@ -26,6 +27,7 @@ const resources = {
 		client: clientTranslations.en,
 		'command-palette': commandPaletteTranslations.en,
 		impersonation: impersonationTranslations.en,
+		pina: pinaTranslations.en,
 		'web-push': webPushTranslations.en
 	},
 	it: {
@@ -38,6 +40,7 @@ const resources = {
 		client: clientTranslations.it,
 		'command-palette': commandPaletteTranslations.it,
 		impersonation: impersonationTranslations.it,
+		pina: pinaTranslations.it,
 		'web-push': webPushTranslations.it
 	}
 } as const

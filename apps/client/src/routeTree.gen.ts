@@ -10,13 +10,16 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as privateRouteRouteImport } from './routes/(private)/route'
+import { Route as pinaRouteRouteImport } from './routes/(pina)/route'
 import { Route as authRouteRouteImport } from './routes/(auth)/route'
 import { Route as ImpersonateIndexRouteImport } from './routes/impersonate/index'
 import { Route as HealthIndexRouteImport } from './routes/health/index'
-import { Route as privateIndexRouteImport } from './routes/(private)/index'
+import { Route as pinaIndexRouteImport } from './routes/(pina)/index'
 import { Route as privateChatRouteRouteImport } from './routes/(private)/chat/route'
 import { Route as authTwoFactorRouteRouteImport } from './routes/(auth)/two-factor/route'
+import { Route as privateExamplesIndexRouteImport } from './routes/(private)/examples/index'
 import { Route as privateChatbotIndexRouteImport } from './routes/(private)/chatbot/index'
+import { Route as pinaDoseIndexRouteImport } from './routes/(pina)/dose/index'
 import { Route as authTwoFactorIndexRouteImport } from './routes/(auth)/two-factor/index'
 import { Route as authSignupIndexRouteImport } from './routes/(auth)/signup/index'
 import { Route as authResetPasswordIndexRouteImport } from './routes/(auth)/reset-password/index'
@@ -42,6 +45,10 @@ const privateRouteRoute = privateRouteRouteImport.update({
   id: '/(private)',
   getParentRoute: () => rootRouteImport,
 } as any)
+const pinaRouteRoute = pinaRouteRouteImport.update({
+  id: '/(pina)',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const authRouteRoute = authRouteRouteImport.update({
   id: '/(auth)',
   getParentRoute: () => rootRouteImport,
@@ -56,10 +63,10 @@ const HealthIndexRoute = HealthIndexRouteImport.update({
   path: '/health/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const privateIndexRoute = privateIndexRouteImport.update({
+const pinaIndexRoute = pinaIndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => privateRouteRoute,
+  getParentRoute: () => pinaRouteRoute,
 } as any)
 const privateChatRouteRoute = privateChatRouteRouteImport.update({
   id: '/chat',
@@ -71,10 +78,20 @@ const authTwoFactorRouteRoute = authTwoFactorRouteRouteImport.update({
   path: '/two-factor',
   getParentRoute: () => authRouteRoute,
 } as any)
+const privateExamplesIndexRoute = privateExamplesIndexRouteImport.update({
+  id: '/examples/',
+  path: '/examples/',
+  getParentRoute: () => privateRouteRoute,
+} as any)
 const privateChatbotIndexRoute = privateChatbotIndexRouteImport.update({
   id: '/chatbot/',
   path: '/chatbot/',
   getParentRoute: () => privateRouteRoute,
+} as any)
+const pinaDoseIndexRoute = pinaDoseIndexRouteImport.update({
+  id: '/dose/',
+  path: '/dose/',
+  getParentRoute: () => pinaRouteRoute,
 } as any)
 const authTwoFactorIndexRoute = authTwoFactorIndexRouteImport.update({
   id: '/',
@@ -192,7 +209,7 @@ const privatebillingBillingOrdersIdIndexRoute =
 export interface FileRoutesByFullPath {
   '/two-factor': typeof authTwoFactorRouteRouteWithChildren
   '/chat': typeof privateChatRouteRoute
-  '/': typeof privateIndexRoute
+  '/': typeof pinaIndexRoute
   '/health/': typeof HealthIndexRoute
   '/impersonate/': typeof ImpersonateIndexRoute
   '/forgot-password/': typeof authForgotPasswordIndexRoute
@@ -202,7 +219,9 @@ export interface FileRoutesByFullPath {
   '/reset-password/': typeof authResetPasswordIndexRoute
   '/signup/': typeof authSignupIndexRoute
   '/two-factor/': typeof authTwoFactorIndexRoute
+  '/dose/': typeof pinaDoseIndexRoute
   '/chatbot/': typeof privateChatbotIndexRoute
+  '/examples/': typeof privateExamplesIndexRoute
   '/two-factor/email/': typeof authTwoFactorEmailIndexRoute
   '/two-factor/methods/': typeof authTwoFactorMethodsIndexRoute
   '/two-factor/recovery/': typeof authTwoFactorRecoveryIndexRoute
@@ -219,7 +238,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/chat': typeof privateChatRouteRoute
-  '/': typeof privateIndexRoute
+  '/': typeof pinaIndexRoute
   '/health': typeof HealthIndexRoute
   '/impersonate': typeof ImpersonateIndexRoute
   '/forgot-password': typeof authForgotPasswordIndexRoute
@@ -229,7 +248,9 @@ export interface FileRoutesByTo {
   '/reset-password': typeof authResetPasswordIndexRoute
   '/signup': typeof authSignupIndexRoute
   '/two-factor': typeof authTwoFactorIndexRoute
+  '/dose': typeof pinaDoseIndexRoute
   '/chatbot': typeof privateChatbotIndexRoute
+  '/examples': typeof privateExamplesIndexRoute
   '/two-factor/email': typeof authTwoFactorEmailIndexRoute
   '/two-factor/methods': typeof authTwoFactorMethodsIndexRoute
   '/two-factor/recovery': typeof authTwoFactorRecoveryIndexRoute
@@ -247,10 +268,11 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/(auth)': typeof authRouteRouteWithChildren
+  '/(pina)': typeof pinaRouteRouteWithChildren
   '/(private)': typeof privateRouteRouteWithChildren
   '/(auth)/two-factor': typeof authTwoFactorRouteRouteWithChildren
   '/(private)/chat': typeof privateChatRouteRoute
-  '/(private)/': typeof privateIndexRoute
+  '/(pina)/': typeof pinaIndexRoute
   '/health/': typeof HealthIndexRoute
   '/impersonate/': typeof ImpersonateIndexRoute
   '/(auth)/forgot-password/': typeof authForgotPasswordIndexRoute
@@ -260,7 +282,9 @@ export interface FileRoutesById {
   '/(auth)/reset-password/': typeof authResetPasswordIndexRoute
   '/(auth)/signup/': typeof authSignupIndexRoute
   '/(auth)/two-factor/': typeof authTwoFactorIndexRoute
+  '/(pina)/dose/': typeof pinaDoseIndexRoute
   '/(private)/chatbot/': typeof privateChatbotIndexRoute
+  '/(private)/examples/': typeof privateExamplesIndexRoute
   '/(auth)/two-factor/email/': typeof authTwoFactorEmailIndexRoute
   '/(auth)/two-factor/methods/': typeof authTwoFactorMethodsIndexRoute
   '/(auth)/two-factor/recovery/': typeof authTwoFactorRecoveryIndexRoute
@@ -290,7 +314,9 @@ export interface FileRouteTypes {
     | '/reset-password/'
     | '/signup/'
     | '/two-factor/'
+    | '/dose/'
     | '/chatbot/'
+    | '/examples/'
     | '/two-factor/email/'
     | '/two-factor/methods/'
     | '/two-factor/recovery/'
@@ -317,7 +343,9 @@ export interface FileRouteTypes {
     | '/reset-password'
     | '/signup'
     | '/two-factor'
+    | '/dose'
     | '/chatbot'
+    | '/examples'
     | '/two-factor/email'
     | '/two-factor/methods'
     | '/two-factor/recovery'
@@ -334,10 +362,11 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/(auth)'
+    | '/(pina)'
     | '/(private)'
     | '/(auth)/two-factor'
     | '/(private)/chat'
-    | '/(private)/'
+    | '/(pina)/'
     | '/health/'
     | '/impersonate/'
     | '/(auth)/forgot-password/'
@@ -347,7 +376,9 @@ export interface FileRouteTypes {
     | '/(auth)/reset-password/'
     | '/(auth)/signup/'
     | '/(auth)/two-factor/'
+    | '/(pina)/dose/'
     | '/(private)/chatbot/'
+    | '/(private)/examples/'
     | '/(auth)/two-factor/email/'
     | '/(auth)/two-factor/methods/'
     | '/(auth)/two-factor/recovery/'
@@ -365,6 +396,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   authRouteRoute: typeof authRouteRouteWithChildren
+  pinaRouteRoute: typeof pinaRouteRouteWithChildren
   privateRouteRoute: typeof privateRouteRouteWithChildren
   HealthIndexRoute: typeof HealthIndexRoute
   ImpersonateIndexRoute: typeof ImpersonateIndexRoute
@@ -377,6 +409,13 @@ declare module '@tanstack/react-router' {
       path: ''
       fullPath: ''
       preLoaderRoute: typeof privateRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/(pina)': {
+      id: '/(pina)'
+      path: ''
+      fullPath: ''
+      preLoaderRoute: typeof pinaRouteRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/(auth)': {
@@ -400,12 +439,12 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HealthIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/(private)/': {
-      id: '/(private)/'
+    '/(pina)/': {
+      id: '/(pina)/'
       path: '/'
       fullPath: '/'
-      preLoaderRoute: typeof privateIndexRouteImport
-      parentRoute: typeof privateRouteRoute
+      preLoaderRoute: typeof pinaIndexRouteImport
+      parentRoute: typeof pinaRouteRoute
     }
     '/(private)/chat': {
       id: '/(private)/chat'
@@ -421,12 +460,26 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof authTwoFactorRouteRouteImport
       parentRoute: typeof authRouteRoute
     }
+    '/(private)/examples/': {
+      id: '/(private)/examples/'
+      path: '/examples'
+      fullPath: '/examples/'
+      preLoaderRoute: typeof privateExamplesIndexRouteImport
+      parentRoute: typeof privateRouteRoute
+    }
     '/(private)/chatbot/': {
       id: '/(private)/chatbot/'
       path: '/chatbot'
       fullPath: '/chatbot/'
       preLoaderRoute: typeof privateChatbotIndexRouteImport
       parentRoute: typeof privateRouteRoute
+    }
+    '/(pina)/dose/': {
+      id: '/(pina)/dose/'
+      path: '/dose'
+      fullPath: '/dose/'
+      preLoaderRoute: typeof pinaDoseIndexRouteImport
+      parentRoute: typeof pinaRouteRoute
     }
     '/(auth)/two-factor/': {
       id: '/(auth)/two-factor/'
@@ -612,10 +665,24 @@ const authRouteRouteWithChildren = authRouteRoute._addFileChildren(
   authRouteRouteChildren,
 )
 
+interface pinaRouteRouteChildren {
+  pinaIndexRoute: typeof pinaIndexRoute
+  pinaDoseIndexRoute: typeof pinaDoseIndexRoute
+}
+
+const pinaRouteRouteChildren: pinaRouteRouteChildren = {
+  pinaIndexRoute: pinaIndexRoute,
+  pinaDoseIndexRoute: pinaDoseIndexRoute,
+}
+
+const pinaRouteRouteWithChildren = pinaRouteRoute._addFileChildren(
+  pinaRouteRouteChildren,
+)
+
 interface privateRouteRouteChildren {
   privateChatRouteRoute: typeof privateChatRouteRoute
-  privateIndexRoute: typeof privateIndexRoute
   privateChatbotIndexRoute: typeof privateChatbotIndexRoute
+  privateExamplesIndexRoute: typeof privateExamplesIndexRoute
   privatebillingBillingIndexRoute: typeof privatebillingBillingIndexRoute
   privatebillingCheckoutIndexRoute: typeof privatebillingCheckoutIndexRoute
   privatebillingPlansIndexRoute: typeof privatebillingPlansIndexRoute
@@ -630,8 +697,8 @@ interface privateRouteRouteChildren {
 
 const privateRouteRouteChildren: privateRouteRouteChildren = {
   privateChatRouteRoute: privateChatRouteRoute,
-  privateIndexRoute: privateIndexRoute,
   privateChatbotIndexRoute: privateChatbotIndexRoute,
+  privateExamplesIndexRoute: privateExamplesIndexRoute,
   privatebillingBillingIndexRoute: privatebillingBillingIndexRoute,
   privatebillingCheckoutIndexRoute: privatebillingCheckoutIndexRoute,
   privatebillingPlansIndexRoute: privatebillingPlansIndexRoute,
@@ -655,6 +722,7 @@ const privateRouteRouteWithChildren = privateRouteRoute._addFileChildren(
 
 const rootRouteChildren: RootRouteChildren = {
   authRouteRoute: authRouteRouteWithChildren,
+  pinaRouteRoute: pinaRouteRouteWithChildren,
   privateRouteRoute: privateRouteRouteWithChildren,
   HealthIndexRoute: HealthIndexRoute,
   ImpersonateIndexRoute: ImpersonateIndexRoute,
