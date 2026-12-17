@@ -21,6 +21,8 @@ const useIsomorphicLayoutEffect =
 
 interface ThemeProviderProps {
 	children: React.ReactNode
+	/** Pins the app to one theme, whatever the cookie or the system says. */
+	forcedTheme?: Theme
 	initialTheme?: Theme
 }
 
@@ -38,12 +40,14 @@ const ThemeProviderContext = createContext<ThemeProviderState>(initialState)
 
 export function ThemeProvider({
 	children,
+	forcedTheme,
 	initialTheme,
 	...props
 }: ThemeProviderProps) {
-	const [theme, setTheme] = useState<Theme>(
+	const [chosenTheme, setTheme] = useState<Theme>(
 		() => initialTheme ?? DEFAULT_THEME
 	)
+	const theme = forcedTheme ?? chosenTheme
 
 	// `initialTheme` comes from the router's dehydrated root context, which a
 	// prerendered SPA shell bakes at build time with no request cookie — always

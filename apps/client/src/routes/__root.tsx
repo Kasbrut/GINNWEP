@@ -38,9 +38,8 @@ import {
 } from '@repo/ui/card'
 import { Toaster } from '@repo/ui/sonner'
 import { Spinner } from '@repo/ui/spinner'
-import type { Theme } from '@repo/ui/theme'
 import { TooltipProvider } from '@repo/ui/tooltip'
-import { cn, formatError } from '@repo/ui/utils'
+import { formatError } from '@repo/ui/utils'
 import { type TKey, translateApp } from '@/lib/i18n'
 import type { RouterContext } from '@/router'
 
@@ -71,54 +70,30 @@ export const Route = createRootRouteWithContext<RouterContext>()({
 
 function RootDocument({ children }: { children: ReactNode }) {
 	const context = Route.useRouteContext()
-	const { appLanguage, theme } = context
-	const resolvedClass = resolveServerThemeClass(theme)
+	const { appLanguage } = context
 
 	return (
 		<html
-			className={cn('h-full', resolvedClass)}
+			className='light h-full'
 			lang={appLanguage}
-			style={resolvedClass ? { colorScheme: resolvedClass } : undefined}
+			style={{ colorScheme: 'light' }}
 			suppressHydrationWarning
 		>
 			<head>
 				<HeadContent />
-				<script
-					// biome-ignore lint/security/noDangerouslySetInnerHtml: inline theme initializer must run synchronously before first paint
-					dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }}
-				/>
 			</head>
 			<body className='h-full'>
-				<AppProviders initialTheme={theme}>{children}</AppProviders>
+				<AppProviders>{children}</AppProviders>
 				<Scripts />
 			</body>
 		</html>
 	)
 }
 
-function resolveServerThemeClass(theme: Theme) {
-	if (theme === 'dark' || theme === 'light') {
-		return theme
-	}
-	return
-}
-
-// Synchronous theme initializer. Runs in <head> before body paint so the
-// `.dark` / `.light` class is on <html> before any CSS rule resolves a value
-// from the theme tokens — no FOUC even in dev where Vite serves CSS via JS.
-// CSP note: needs `script-src 'sha256-<HASH>'` (or `'unsafe-inline'`) on the
-// deployed CSP header. Keep this script byte-for-byte stable to keep the hash valid.
-const THEME_INIT_SCRIPT = `(()=>{try{const m=document.cookie.match(/(?:^|; )theme=([^;]*)/);const t=m?decodeURIComponent(m[1]):'';const r=t==='dark'||t==='light'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const h=document.documentElement;h.classList.add(r);h.style.colorScheme=r;h.style.backgroundColor=r==='dark'?'oklch(0.145 0 0)':'oklch(1 0 0)';}catch{}})();`
-
-function AppProviders({
-	children,
-	initialTheme
-}: {
-	children: ReactNode
-	initialTheme: Theme
-}) {
+// Light only: the poster palette has no dark version.
+function AppProviders({ children }: { children: ReactNode }) {
 	return (
-		<ThemeProvider initialTheme={initialTheme}>
+		<ThemeProvider forcedTheme='light' initialTheme='light'>
 			<TooltipProvider>
 				<Toaster />
 				{children}
