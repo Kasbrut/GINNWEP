@@ -17,6 +17,8 @@ import type { NamespaceMap, TKeyOf } from './types'
 interface AppI18nResources<Namespaces extends NamespaceMap> {
 	en: Namespaces
 	it: Namespaces
+	/** Partial: what an app has not translated falls back to English. */
+	uk?: Partial<Record<keyof Namespaces, Record<string, unknown>>>
 }
 
 /**

@@ -7,7 +7,7 @@ import i18next from 'i18next'
 
 const DEFAULT_LANGUAGE_CODE = 'en' as const
 
-export type AppLanguageCode = 'en' | 'it'
+export type AppLanguageCode = 'en' | 'it' | 'uk'
 
 export interface AppLanguage {
 	label: string
@@ -21,7 +21,8 @@ export const DEFAULT_LANGUAGE = {
 
 export const APP_LANGUAGES = [
 	DEFAULT_LANGUAGE,
-	{ label: 'Italiano (IT)', code: 'it' }
+	{ label: 'Italiano (IT)', code: 'it' },
+	{ label: 'Українська (UA)', code: 'uk' }
 ] as const satisfies readonly AppLanguage[]
 
 export function getInitialAppLanguage(): AppLanguageCode {

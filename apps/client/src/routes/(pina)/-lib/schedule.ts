@@ -6,6 +6,7 @@ import {
 	parseISO,
 	startOfDay
 } from 'date-fns'
+import i18n from '@/lib/i18n'
 import {
 	type DoseEntry,
 	isSettled,
@@ -16,16 +17,20 @@ import type { Medicine } from '@/routes/(pina)/-stores/medicine-store'
 /** Fewest days of stock left before the medicine gets flagged. */
 export const LOW_STOCK_DAYS = 3
 
-/** "20min", "1h", "1h 30min": the same in every language. */
+/** "20min", "1h", "1h 30min", in the current language. */
 export function formatDuration(totalMinutes: number) {
 	const hours = Math.floor(totalMinutes / 60)
 	const minutes = totalMinutes % 60
 
 	if (hours === 0) {
-		return `${minutes}min`
+		return i18n.t('pina:duration.minutes', { count: minutes })
 	}
 
-	return minutes === 0 ? `${hours}h` : `${hours}h ${minutes}min`
+	const hoursText = i18n.t('pina:duration.hours', { count: hours })
+
+	return minutes === 0
+		? hoursText
+		: `${hoursText} ${i18n.t('pina:duration.minutes', { count: minutes })}`
 }
 
 function isActiveOn(medicine: Medicine, day: Date) {

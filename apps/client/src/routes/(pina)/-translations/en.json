@@ -177,6 +177,10 @@
 			"updated": "{{name}}: changes saved."
 		}
 	},
+	"duration": {
+		"hours": "{{count}}h",
+		"minutes": "{{count}}min"
+	},
 	"give": {
 		"cancel": "Cancel",
 		"confirm": "Confirm",
@@ -217,6 +221,7 @@
 		"tablets_other": "{{count}} tablets",
 		"title": "The ship's log"
 	},
+	"language": "Language",
 	"menu": {
 		"dose": "Shift",
 		"drugs": "Medicines",

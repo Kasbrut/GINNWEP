@@ -1,13 +1,14 @@
 import i18n, { type AppLanguage, DEFAULT_LANGUAGE } from '@repo/i18n'
 import { endOfDay, isToday, isYesterday, startOfDay, subDays } from 'date-fns'
-import { enUS, it, type Locale } from 'date-fns/locale'
+import { enUS, it, type Locale, uk } from 'date-fns/locale'
 import { format, formatInTimeZone } from 'date-fns-tz'
 import type { DateRange } from 'react-day-picker'
 import { z } from 'zod'
 
 const locales = {
 	en: enUS,
-	it
+	it,
+	uk
 } as const satisfies Record<AppLanguage['code'], Locale>
 
 export const zDateSearchParam = z

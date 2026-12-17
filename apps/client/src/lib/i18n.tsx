@@ -42,6 +42,10 @@ const resources = {
 		impersonation: impersonationTranslations.it,
 		pina: pinaTranslations.it,
 		'web-push': webPushTranslations.it
+	},
+	// Only the Pina app speaks Ukrainian; the rest falls back to English.
+	uk: {
+		pina: pinaTranslations.uk
 	}
 } as const
 

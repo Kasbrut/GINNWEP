@@ -177,6 +177,10 @@
 			"updated": "{{name}}: modifiche salvate."
 		}
 	},
+	"duration": {
+		"hours": "{{count}}h",
+		"minutes": "{{count}}min"
+	},
 	"give": {
 		"cancel": "Annulla",
 		"confirm": "Confermo",
@@ -217,6 +221,7 @@
 		"tablets_other": "{{count}} compresse",
 		"title": "Il diario di bordo"
 	},
+	"language": "Lingua",
 	"menu": {
 		"dose": "Turno",
 		"drugs": "Medicine",
