@@ -2,7 +2,10 @@ import { Button } from '@repo/ui/button'
 import { createFileRoute, Outlet } from '@tanstack/react-router'
 import { toast } from 'sonner'
 import { useTranslation } from '@/lib/i18n'
+import { Clock } from './-components/clock'
 import { MainMenu } from './-components/main-menu'
+import { useClockStore } from './-stores/clock-store'
+import { useDoseStore } from './-stores/dose-store'
 import { useMedicineStore } from './-stores/medicine-store'
 import { useShiftStore } from './-stores/shift-store'
 
@@ -15,6 +18,7 @@ export const Route = createFileRoute('/(pina)')({
 function PinaLayout() {
 	return (
 		<div className='flex h-dvh flex-col overflow-hidden bg-poster-sky font-medium font-poster text-poster-ink'>
+			<Clock />
 			<div className='min-h-0 flex-1 overflow-y-auto overflow-x-hidden'>
 				<Outlet />
 			</div>
@@ -42,6 +46,8 @@ function Sea() {
 			<Button
 				className='h-12 text-base text-poster-foam underline focus-visible:ring-poster-foam'
 				onClick={async () => {
+					useClockStore.setState(useClockStore.getInitialState())
+					useDoseStore.setState(useDoseStore.getInitialState())
 					useMedicineStore.setState(
 						useMedicineStore.getInitialState()
 					)

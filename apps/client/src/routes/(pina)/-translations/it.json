@@ -95,9 +95,26 @@
 		"who": "«Nonna, chi c'è dietro di te?»",
 		"wind": "«Il vento ha 32 anni.»"
 	},
+	"history": {
+		"empty": "Ancora nessuna dose segnata. Il medico avrà poco da chiedere.",
+		"given": "Data",
+		"intro": "Chi ha dato cosa, e quando. Da mostrare al medico a testa alta.",
+		"late": "In ritardo, era per le {{time}}",
+		"missed": "Dimenticata",
+		"shady_close": "Arriva il medico!",
+		"shady_empty": "Niente da nascondere. Strano.",
+		"shady_intro": "Queste al medico non le raccontiamo. La nonna dice che erano mentine.",
+		"shady_open": "Non premere",
+		"shady_title": "Tu non hai visto niente",
+		"skipped": "Saltata",
+		"tablets_one": "{{count}} compressa",
+		"tablets_other": "{{count}} compresse",
+		"title": "Il diario di bordo"
+	},
 	"menu": {
 		"dose": "Turno",
 		"drugs": "Medicine",
+		"history": "Storico",
 		"label": "Menu principale"
 	},
 	"nonna_alt": "Nonna Pina a braccia aperte sulla prua di una nave da crociera. Due mani misteriose la tengono per i fianchi.",

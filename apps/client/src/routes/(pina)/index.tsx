@@ -1,10 +1,8 @@
-import { formatLocaleDate } from '@repo/ui/dates'
 import { createFileRoute } from '@tanstack/react-router'
 import { useTranslation } from '@/lib/i18n'
 import { Porthole } from './-components/porthole'
 import { ShipBow } from './-components/ship-bow'
 import { GRANDCHILD_IDS, GRANDCHILDREN } from './-lib/grandchildren'
-import { NOW } from './-lib/now'
 import { useShiftStore } from './-stores/shift-store'
 
 export const Route = createFileRoute('/(pina)/')({
@@ -17,9 +15,6 @@ function ChooseGrandchildPage() {
 	return (
 		<main className='flex min-h-full flex-col overflow-x-clip'>
 			<header className='px-4 pt-3 text-center [@media(min-height:740px)]:pt-5'>
-				<time className='text-sm' dateTime='2026-12-17T15:00'>
-					{formatLocaleDate(NOW, 'PPPP, p')}
-				</time>
 				<h1 className='mx-auto my-1 max-w-[12em] text-balance font-poster-title text-[clamp(30px,9vw,60px)] leading-none [@media(min-height:740px)]:my-2'>
 					{t('pina:choose.title')}
 				</h1>

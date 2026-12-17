@@ -95,9 +95,26 @@
 		"who": "“Grandma, who's that behind you?”",
 		"wind": "“The wind is 32 years old.”"
 	},
+	"history": {
+		"empty": "No doses recorded yet. The doctor won't have much to ask.",
+		"given": "Given",
+		"intro": "Who gave what, and when. Show it to the doctor with your head held high.",
+		"late": "Late, it was due at {{time}}",
+		"missed": "Forgotten",
+		"shady_close": "The doctor's coming!",
+		"shady_empty": "Nothing to hide. Odd.",
+		"shady_intro": "We don't tell the doctor about these. Grandma says they were mints.",
+		"shady_open": "Do not press",
+		"shady_title": "You saw nothing",
+		"skipped": "Skipped",
+		"tablets_one": "{{count}} tablet",
+		"tablets_other": "{{count}} tablets",
+		"title": "The ship's log"
+	},
 	"menu": {
 		"dose": "Shift",
 		"drugs": "Medicines",
+		"history": "History",
 		"label": "Main menu"
 	},
 	"nonna_alt": "Grandma Pina at the bow of a cruise ship, arms spread wide. Two mysterious hands hold her by the waist.",

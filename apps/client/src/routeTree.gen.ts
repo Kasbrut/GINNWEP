@@ -19,6 +19,7 @@ import { Route as privateChatRouteRouteImport } from './routes/(private)/chat/ro
 import { Route as authTwoFactorRouteRouteImport } from './routes/(auth)/two-factor/route'
 import { Route as privateExamplesIndexRouteImport } from './routes/(private)/examples/index'
 import { Route as privateChatbotIndexRouteImport } from './routes/(private)/chatbot/index'
+import { Route as pinaHistoryIndexRouteImport } from './routes/(pina)/history/index'
 import { Route as pinaDrugsIndexRouteImport } from './routes/(pina)/drugs/index'
 import { Route as pinaDoseIndexRouteImport } from './routes/(pina)/dose/index'
 import { Route as authTwoFactorIndexRouteImport } from './routes/(auth)/two-factor/index'
@@ -88,6 +89,11 @@ const privateChatbotIndexRoute = privateChatbotIndexRouteImport.update({
   id: '/chatbot/',
   path: '/chatbot/',
   getParentRoute: () => privateRouteRoute,
+} as any)
+const pinaHistoryIndexRoute = pinaHistoryIndexRouteImport.update({
+  id: '/history/',
+  path: '/history/',
+  getParentRoute: () => pinaRouteRoute,
 } as any)
 const pinaDrugsIndexRoute = pinaDrugsIndexRouteImport.update({
   id: '/drugs/',
@@ -227,6 +233,7 @@ export interface FileRoutesByFullPath {
   '/two-factor/': typeof authTwoFactorIndexRoute
   '/dose/': typeof pinaDoseIndexRoute
   '/drugs/': typeof pinaDrugsIndexRoute
+  '/history/': typeof pinaHistoryIndexRoute
   '/chatbot/': typeof privateChatbotIndexRoute
   '/examples/': typeof privateExamplesIndexRoute
   '/two-factor/email/': typeof authTwoFactorEmailIndexRoute
@@ -257,6 +264,7 @@ export interface FileRoutesByTo {
   '/two-factor': typeof authTwoFactorIndexRoute
   '/dose': typeof pinaDoseIndexRoute
   '/drugs': typeof pinaDrugsIndexRoute
+  '/history': typeof pinaHistoryIndexRoute
   '/chatbot': typeof privateChatbotIndexRoute
   '/examples': typeof privateExamplesIndexRoute
   '/two-factor/email': typeof authTwoFactorEmailIndexRoute
@@ -292,6 +300,7 @@ export interface FileRoutesById {
   '/(auth)/two-factor/': typeof authTwoFactorIndexRoute
   '/(pina)/dose/': typeof pinaDoseIndexRoute
   '/(pina)/drugs/': typeof pinaDrugsIndexRoute
+  '/(pina)/history/': typeof pinaHistoryIndexRoute
   '/(private)/chatbot/': typeof privateChatbotIndexRoute
   '/(private)/examples/': typeof privateExamplesIndexRoute
   '/(auth)/two-factor/email/': typeof authTwoFactorEmailIndexRoute
@@ -325,6 +334,7 @@ export interface FileRouteTypes {
     | '/two-factor/'
     | '/dose/'
     | '/drugs/'
+    | '/history/'
     | '/chatbot/'
     | '/examples/'
     | '/two-factor/email/'
@@ -355,6 +365,7 @@ export interface FileRouteTypes {
     | '/two-factor'
     | '/dose'
     | '/drugs'
+    | '/history'
     | '/chatbot'
     | '/examples'
     | '/two-factor/email'
@@ -389,6 +400,7 @@ export interface FileRouteTypes {
     | '/(auth)/two-factor/'
     | '/(pina)/dose/'
     | '/(pina)/drugs/'
+    | '/(pina)/history/'
     | '/(private)/chatbot/'
     | '/(private)/examples/'
     | '/(auth)/two-factor/email/'
@@ -485,6 +497,13 @@ declare module '@tanstack/react-router' {
       fullPath: '/chatbot/'
       preLoaderRoute: typeof privateChatbotIndexRouteImport
       parentRoute: typeof privateRouteRoute
+    }
+    '/(pina)/history/': {
+      id: '/(pina)/history/'
+      path: '/history'
+      fullPath: '/history/'
+      preLoaderRoute: typeof pinaHistoryIndexRouteImport
+      parentRoute: typeof pinaRouteRoute
     }
     '/(pina)/drugs/': {
       id: '/(pina)/drugs/'
@@ -688,12 +707,14 @@ interface pinaRouteRouteChildren {
   pinaIndexRoute: typeof pinaIndexRoute
   pinaDoseIndexRoute: typeof pinaDoseIndexRoute
   pinaDrugsIndexRoute: typeof pinaDrugsIndexRoute
+  pinaHistoryIndexRoute: typeof pinaHistoryIndexRoute
 }
 
 const pinaRouteRouteChildren: pinaRouteRouteChildren = {
   pinaIndexRoute: pinaIndexRoute,
   pinaDoseIndexRoute: pinaDoseIndexRoute,
   pinaDrugsIndexRoute: pinaDrugsIndexRoute,
+  pinaHistoryIndexRoute: pinaHistoryIndexRoute,
 }
 
 const pinaRouteRouteWithChildren = pinaRouteRoute._addFileChildren(
