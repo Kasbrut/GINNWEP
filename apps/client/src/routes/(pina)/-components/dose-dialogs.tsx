@@ -35,6 +35,7 @@ import {
 	undoDose,
 	useDoseStore
 } from '@/routes/(pina)/-stores/dose-store'
+import { MEDICINE_LOOKS } from '@/routes/(pina)/drugs/-lib/medicine-looks'
 
 /**
  * The shell stays mounted and takes `open`: `useIsMobile` is false on its first
@@ -97,7 +98,7 @@ function GiveDoseForm(props: {
 				</ResponsiveDialogTitle>
 				<ResponsiveDialogDescription className='text-base text-poster-ink'>
 					{t('pina:give.description', {
-						dose: t('pina:units.pills', {
+						dose: t(MEDICINE_LOOKS[medicine.look].unit.countKey, {
 							count: medicine.dose
 						}),
 						time: props.slot.time

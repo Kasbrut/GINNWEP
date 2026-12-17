@@ -81,6 +81,21 @@
 	--animate-drift: drift 4s ease-in-out infinite alternate;
 	--animate-porthole: porthole 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
 
+	--animate-swallow: swallow 2.6s cubic-bezier(0.3, 0.7, 0.4, 1) both;
+
+	@keyframes swallow {
+		from {
+			transform: translate(-60vw, 45vh) rotate(-540deg) scale(3);
+		}
+		75% {
+			opacity: 1;
+			transform: none;
+		}
+		to {
+			opacity: 0;
+			transform: scale(0.2);
+		}
+	}
 	@keyframes drift {
 		from {
 			transform: translateX(-24px);
@@ -216,7 +231,7 @@
 	--primary-foreground: var(--color-poster-foam);
 	--muted: #14193a1a;
 	--border: #14193a80;
-	--input: #14193a80;
+	--input: #14193a40;
 	--ring: var(--color-poster-sea);
 	--destructive: var(--color-poster-hull-shade);
 }

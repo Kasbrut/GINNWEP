@@ -22,6 +22,8 @@ import {
 	useWatch
 } from 'react-hook-form'
 import { type TKey, useTranslation } from '@/lib/i18n'
+import type { Medicine } from '@/routes/(pina)/-stores/medicine-store'
+import { MEDICINE_LOOKS } from '@/routes/(pina)/drugs/-lib/medicine-looks'
 import {
 	type MedicineConfig,
 	MedicineSchema
@@ -32,11 +34,12 @@ export function MedicineForm({
 	onRemove,
 	onSave
 }: {
-	medicine?: MedicineConfig
+	medicine?: Medicine
 	onRemove?: () => void
 	onSave: (config: MedicineConfig) => void
 }) {
 	const { t } = useTranslation()
+	const { unit } = MEDICINE_LOOKS[medicine?.look ?? 'generic']
 	const form = useForm<MedicineConfig>({
 		resolver: zodResolver(MedicineSchema),
 		defaultValues: medicine ?? NEW_MEDICINE
@@ -53,12 +56,12 @@ export function MedicineForm({
 					<FormInput label={t('pina:drugs.form.name')} name='name' />
 					<div className='grid grid-cols-2 items-start gap-4'>
 						<FormInput
-							label={t('pina:drugs.form.dose')}
+							label={t(unit.doseLabelKey)}
 							name='dose'
 							type='number'
 						/>
 						<FormInput
-							label={t('pina:drugs.form.stock')}
+							label={t(unit.stockLabelKey)}
 							name='stock'
 							type='number'
 						/>

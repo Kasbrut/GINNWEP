@@ -15,6 +15,7 @@ import {
 	useDoseStore
 } from '@/routes/(pina)/-stores/dose-store'
 import type { Medicine } from '@/routes/(pina)/-stores/medicine-store'
+import { MEDICINE_LOOKS } from '@/routes/(pina)/drugs/-lib/medicine-looks'
 import { GiveDoseDialog, SkipDoseDialog } from './dose-dialogs'
 import { LowStockBadge } from './low-stock-badge'
 
@@ -123,7 +124,9 @@ function PendingDose(props: { grandchildId: GrandchildId; slot: Slot }) {
 			</h2>
 			<p className='mt-2 text-lg'>
 				{t('pina:today.dose_at', {
-					dose: t('pina:units.pills', { count: medicine.dose }),
+					dose: t(MEDICINE_LOOKS[medicine.look].unit.countKey, {
+						count: medicine.dose
+					}),
 					time: props.slot.time
 				})}
 			</p>

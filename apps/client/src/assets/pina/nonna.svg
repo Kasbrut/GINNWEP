@@ -4,7 +4,15 @@
 .scarf{animation:flap 1.6s ease-in-out infinite alternate;transform-origin:222px 148px}
 @keyframes sway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
 @keyframes flap{from{transform:rotate(-5deg)}to{transform:rotate(6deg) scaleX(1.06)}}
-@media(prefers-reduced-motion:reduce){.nonna,.scarf{animation:none}}
+.smoke path{opacity:0;transform-box:fill-box;transform-origin:center;animation:puff 5s ease-out infinite}
+.smoke path:nth-child(2){animation-delay:-1s}
+.smoke path:nth-child(3){animation-delay:-2s}
+.smoke path:nth-child(4){animation-delay:-3s}
+.smoke path:nth-child(5){animation-delay:-4s}
+.ember{animation:glow 2s ease-in-out infinite alternate}
+@keyframes puff{0%{opacity:0;transform:scale(.6)}12%{opacity:1}35%{transform:translate(12px,-26px) scale(1.5) rotate(12deg)}65%{opacity:.8;transform:translate(8px,-58px) scale(2.3) rotate(-8deg)}100%{opacity:0;transform:translate(28px,-96px) scale(3.4) rotate(14deg)}}
+@keyframes glow{from{fill:#e2371f}to{fill:#ff8a3d}}
+@media(prefers-reduced-motion:reduce){.nonna,.scarf,.ember,.smoke path{animation:none}.smoke path{opacity:.8}.smoke path:nth-child(2){transform:translate(8px,-18px) scale(1.5)}.smoke path:nth-child(3){transform:translate(18px,-42px) scale(2.2)}.smoke path:nth-child(4){transform:translate(30px,-72px) scale(3)}}
 </style>
 <g class="nonna">
 <!-- someone behind her: never a face -->
@@ -22,6 +30,11 @@ class="scarf"
 d="M214 140q40-26 74 0t84-10q-14 18-4 40 -44 14-82-6t-72 0z"
 fill="#e2371f"
 />
+<!-- his sleeves, reaching round from behind -->
+<g fill="none" stroke-linecap="round">
+<path d="M166 176Q100 206 144 232M234 176Q300 206 256 232" stroke="#c23f74" stroke-width="25"/>
+<path d="M166 176Q100 206 144 232M234 176Q300 206 256 232" stroke="#f0609a" stroke-width="21"/>
+</g>
 <!-- arms -->
 <g fill="none" stroke-linecap="round">
 <path
@@ -114,22 +127,35 @@ fill="#b92513"
 <circle cx="228" cy="156" r="5" />
 </g>
 <!-- the hands -->
-<g>
-<g
-fill="none"
-stroke="#c97c4b"
-stroke-width="10"
-stroke-linecap="round"
->
-<path
-d="M146 218l26 2M144 228l30 2M145 238l27 1M254 218l-26 2M256 228l-30 2M255 238l-27 1"
-/>
+<g id="hand">
+<path d="M137 222q12-9 22-4l2 33q-12 7-23-3z" fill="#c97c4b" stroke="#8f4f28" stroke-width="1.250" stroke-linejoin="round"/>
+<g fill="none" stroke-linecap="round">
+<path d="M152 225L178 221" stroke="#8f4f28" stroke-width="10.500"/><path d="M152 225L178 221" stroke="#c97c4b" stroke-width="8"/>
+<path d="M152 233L183 231" stroke="#8f4f28" stroke-width="10.500"/><path d="M152 233L183 231" stroke="#c97c4b" stroke-width="8"/>
+<path d="M152 241L181 241" stroke="#8f4f28" stroke-width="10.500"/><path d="M152 241L181 241" stroke="#c97c4b" stroke-width="8"/>
+<path d="M152 248L174 250" stroke="#8f4f28" stroke-width="10.500"/><path d="M152 248L174 250" stroke="#c97c4b" stroke-width="8"/>
+<path d="M148 224Q152 212 163 207" stroke="#8f4f28" stroke-width="11.500"/><path d="M147 226Q152 212 163 207" stroke="#c97c4b" stroke-width="9"/>
+<path d="M177 220l2-.3M182 230.500l2-.1M180 241h2M173 250l2 .1M162 206l2-1" stroke="#eab48c" stroke-width="4"/>
 </g>
-<path
-d="M228 225l8-1"
-stroke="#ffd02e"
-stroke-width="4"
-/>
+<path d="M131 219l10-5q4 18 1 38l-10-3q3-15-1-30z" fill="#fffdf6" stroke="#d9d5c8"/>
+</g>
+<use href="#hand" transform="matrix(-1 0 0 1 400 0)"/>
+<path d="M231 227l.6 8" stroke="#ffd02e" stroke-width="4"/>
+<!-- her therapy -->
+<g transform="translate(208 131) rotate(-15)">
+<path d="M0-2.200L46-5q3 5 0 10L0 2.200z" fill="#fffdf6" stroke="#a39d8a" stroke-linejoin="round"/>
+<path d="M0-2.200l11-.7v5.800l-11-.7z" fill="#e79a1c"/>
+<path d="M41-4.700L46-5q3 5 0 10l-5-.3q2-4.700 0-9.400z" fill="#6b675c"/>
+<path class="ember" d="M45-5q8 1 8 5t-8 5q2-5 0-10z" fill="#e2371f"/>
+</g>
+<g transform="translate(262 108)">
+<g class="smoke" fill="#fffdf6">
+<path d="M-6 3a4 4 0 0 1 1-7 5 5 0 0 1 9-1 4 4 0 0 1 2 8q-6 3-12 0z"/>
+<path d="M-6 3a4 4 0 0 1 1-7 5 5 0 0 1 9-1 4 4 0 0 1 2 8q-6 3-12 0z"/>
+<path d="M-6 3a4 4 0 0 1 1-7 5 5 0 0 1 9-1 4 4 0 0 1 2 8q-6 3-12 0z"/>
+<path d="M-6 3a4 4 0 0 1 1-7 5 5 0 0 1 9-1 4 4 0 0 1 2 8q-6 3-12 0z"/>
+<path d="M-6 3a4 4 0 0 1 1-7 5 5 0 0 1 9-1 4 4 0 0 1 2 8q-6 3-12 0z"/>
+</g>
 </g>
 </g>
 </svg>

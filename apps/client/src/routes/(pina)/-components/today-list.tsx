@@ -2,6 +2,7 @@ import { Check, Clock, SkipForward } from 'lucide-react'
 import { useTranslation } from '@/lib/i18n'
 import { GRANDCHILDREN } from '@/routes/(pina)/-lib/grandchildren'
 import { formatDuration, type Slot } from '@/routes/(pina)/-lib/schedule'
+import { MEDICINE_LOOKS } from '@/routes/(pina)/drugs/-lib/medicine-looks'
 import { LowStockBadge } from './low-stock-badge'
 
 /** The rest of the day's plan, in time order, with what was already settled. */
@@ -53,9 +54,12 @@ function SlotRow(props: { slot: Slot }) {
 					<span className='font-medium'>
 						{' · '}
 						{t('pina:today.dose_at', {
-							dose: t('pina:units.pills', {
-								count: medicine.dose
-							}),
+							dose: t(
+								MEDICINE_LOOKS[medicine.look].unit.countKey,
+								{
+									count: medicine.dose
+								}
+							),
 							time: props.slot.time
 						})}
 					</span>

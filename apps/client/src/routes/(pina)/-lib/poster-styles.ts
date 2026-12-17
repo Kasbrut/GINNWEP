@@ -4,4 +4,4 @@ export const POSTER_BUTTON =
 
 /** Dialogs and drawers render in a portal, outside the poster layout, so they carry the look themselves. */
 export const POSTER_DIALOG =
-	'border-4 border-poster-ink bg-poster-foam font-medium font-poster text-poster-ink shadow-[0_6px_0_var(--color-poster-ink)] ring-0 sm:max-w-md sm:rounded-3xl'
+	'poster-surface border-4 border-poster-ink bg-poster-foam font-medium font-poster text-poster-ink shadow-[0_6px_0_var(--color-poster-ink)] ring-0 sm:max-w-md sm:rounded-3xl'

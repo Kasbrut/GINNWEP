@@ -51,7 +51,7 @@ function Hull() {
 							className='group w-full cursor-pointer outline-none'
 							onClick={async () => {
 								useShiftStore.setState({ grandchildId: id })
-								await navigate({ to: '/dose' })
+								await navigate({ to: '/nonna' })
 							}}
 							type='button'
 						>

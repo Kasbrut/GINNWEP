@@ -51,7 +51,7 @@ export function MedicineCard({ medicine }: { medicine: Medicine }) {
 				</li>
 				<li>
 					<Pill aria-hidden='true' />
-					{t('pina:drugs.dose', { count: medicine.dose })}
+					{t(look.unit.doseKey, { count: medicine.dose })}
 				</li>
 				<li>
 					<CalendarDays aria-hidden='true' />
@@ -80,7 +80,9 @@ function Stock({ medicine }: { medicine: Medicine }) {
 		>
 			<p className='leading-snug'>
 				<strong className='block'>
-					{t('pina:drugs.stock', { count: medicine.stock })}
+					{t(MEDICINE_LOOKS[medicine.look].unit.stockKey, {
+						count: medicine.stock
+					})}
 				</strong>
 				{!isOut && daysLeft > 0 && (
 					<span className='text-sm'>

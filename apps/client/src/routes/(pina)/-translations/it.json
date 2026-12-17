@@ -1,4 +1,41 @@
 {
+	"ask": {
+		"boyfriend": {
+			"answer": "«Nessuno, è il vento.» Il vento ha un anello al dito.",
+			"question": "Chi c'è dietro di te?"
+		},
+		"change_grandchild": "Cambia nipote",
+		"dealer": {
+			"message_one": "ciao, la nonna è rimasta con {{count}}. il solito? 👀",
+			"message_other": "ciao, la nonna è rimasta con {{count}}. il solito? 👀",
+			"name": "Numero sconosciuto"
+		},
+		"give": "Dagliela",
+		"left_today_one": "Oggi ancora {{count}} volta",
+		"left_today_other": "Oggi ancora {{count}} volte",
+		"low": "{{name}} sta finendo: {{stock}} in casa. Passa in farmacia.",
+		"max_reached": "Per oggi basta. Se ne riparla dopo mezzanotte.",
+		"next": {
+			"answer": "«Io? Niente, tesoro. Sto benissimo.» Il piano dice altro:",
+			"question": "Cosa devi prendere?"
+		},
+		"other": {
+			"answer": "«Fammi vedere cosa c'è nel cassetto.»",
+			"empty": "Niente al bisogno nel cassetto. Per ora.",
+			"question": "Ti serve altro?"
+		},
+		"out": "Non ne resta abbastanza per una dose.",
+		"prompt": "Cosa le chiedi?",
+		"restock": "Aggiorna le scorte",
+		"taken": {
+			"answer": "«Non mi ricordo. Chiedi a WhatsApp.» Qui invece è scritto:",
+			"empty": "Oggi ancora niente. Nemmeno una caramella.",
+			"question": "Cosa hai già preso?"
+		},
+		"tap_to_skip": "Tocca per tornare a riva",
+		"titanic": "Sto volando!",
+		"title": "{{name}}, interroga la nonna"
+	},
 	"chat": {
 		"event": {
 			"given": "{{name}} ha dato {{medicine}} alle {{time}}",
@@ -61,6 +98,8 @@
 	},
 	"drugs": {
 		"add": "Aggiungi medicina",
+		"dose_joints_one": "{{count}} canna per volta",
+		"dose_joints_other": "{{count}} canne per volta",
 		"dose_one": "{{count}} compressa per volta",
 		"dose_other": "{{count}} compresse per volta",
 		"duration": {
@@ -85,6 +124,7 @@
 			"days": "Quanti giorni",
 			"description": "Copia dalla scatola, non dai ricordi della nonna.",
 			"dose": "Compresse per volta",
+			"dose_joints": "Canne per volta",
 			"duration": "Per quanto",
 			"edit_title": "Sistema {{name}}",
 			"first_time": "Ora della prima dose",
@@ -102,6 +142,7 @@
 			"starts_on": "Dal giorno",
 			"stock": "Compresse in casa",
 			"stock_hint": "Contale davvero. Finiscono sempre prima del previsto.",
+			"stock_joints": "Canne in casa",
 			"time": "Orario {{number}}"
 		},
 		"frequency": {
@@ -124,6 +165,8 @@
 			"xanax": "Prima delle telefonate, mai durante."
 		},
 		"out": "Finita",
+		"stock_joints_one": "{{count}} canna in casa",
+		"stock_joints_other": "{{count}} canne in casa",
 		"stock_one": "{{count}} compressa in casa",
 		"stock_other": "{{count}} compresse in casa",
 		"title": "La farmacia di nonna",
@@ -160,6 +203,8 @@
 		"empty": "Ancora nessuna dose segnata. Il medico avrà poco da chiedere.",
 		"given": "Data",
 		"intro": "Chi ha dato cosa, e quando. Da mostrare al medico a testa alta.",
+		"joints_one": "{{count}} canna",
+		"joints_other": "{{count}} canne",
 		"late": "In ritardo, era per le {{time}}",
 		"missed": "Dimenticata",
 		"shady_close": "Arriva il medico!",
@@ -176,9 +221,10 @@
 		"dose": "Turno",
 		"drugs": "Medicine",
 		"history": "Storico",
-		"label": "Menu principale"
+		"label": "Menu principale",
+		"nonna": "Nonna"
 	},
-	"nonna_alt": "Nonna Pina a braccia aperte sulla prua di una nave da crociera. Due mani misteriose la tengono per i fianchi.",
+	"nonna_alt": "Nonna Pina a braccia aperte sulla prua di una nave da crociera, con uno spinello acceso in bocca. Due mani misteriose la tengono per i fianchi.",
 	"reset": {
 		"action": "Ripristina dati di prova",
 		"done": "Tutto come prima. Anche il fidanzato."
@@ -214,9 +260,5 @@
 		"rest_title": "Il resto della giornata",
 		"skip": "Salta",
 		"skipped_by": "Dose saltata da {{name}}"
-	},
-	"units": {
-		"pills_one": "{{count}} compressa",
-		"pills_other": "{{count}} compresse"
 	}
 }

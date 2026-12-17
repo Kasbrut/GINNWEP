@@ -36,7 +36,7 @@ export function ChatLauncher() {
 		<>
 			<Button
 				aria-label={t('pina:chat.open', { count: unread })}
-				className='absolute right-3 bottom-[calc(100%+12px)] h-14 gap-2 rounded-full rounded-br-md border-4 border-poster-ink bg-poster-foam px-5 font-poster-title text-lg text-poster-ink shadow-[0_4px_0_var(--color-poster-ink)] hover:bg-poster-glass focus-visible:ring-poster-foam'
+				className='absolute right-3 bottom-[calc(100%+12px)] h-14 gap-2 rounded-full rounded-br-md border-4 border-poster-ink bg-poster-foam px-5 font-poster-title text-lg text-poster-ink shadow-[0_4px_0_var(--color-poster-ink)] hover:bg-poster-glass focus-visible:ring-poster-foam dark:bg-poster-foam dark:hover:bg-poster-glass'
 				onClick={() => setIsOpen(true)}
 				variant='outline'
 			>

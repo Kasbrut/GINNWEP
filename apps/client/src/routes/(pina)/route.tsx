@@ -5,6 +5,7 @@ import { useTranslation } from '@/lib/i18n'
 import { ChatLauncher } from './-components/chat-launcher'
 import { Clock } from './-components/clock'
 import { MainMenu } from './-components/main-menu'
+import { TitanicMoment } from './-components/titanic-moment'
 import { useChatStore } from './-stores/chat-store'
 import { useClockStore } from './-stores/clock-store'
 import { useDoseStore } from './-stores/dose-store'
@@ -19,12 +20,13 @@ export const Route = createFileRoute('/(pina)')({
 
 function PinaLayout() {
 	return (
-		<div className='flex h-dvh flex-col overflow-hidden bg-poster-sky font-medium font-poster text-poster-ink'>
+		<div className='poster-surface flex h-dvh flex-col overflow-hidden bg-poster-sky font-medium font-poster text-poster-ink'>
 			<Clock />
 			<div className='min-h-0 flex-1 overflow-y-auto overflow-x-hidden'>
 				<Outlet />
 			</div>
 			<Sea />
+			<TitanicMoment />
 		</div>
 	)
 }

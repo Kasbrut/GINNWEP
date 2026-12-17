@@ -206,8 +206,8 @@ export const useDoseStore = create(
 )
 
 interface SettleInput {
-	/** The `yyyy-MM-ddTHH:mm` the plan asked for. */
-	dueAt: string
+	/** The `yyyy-MM-ddTHH:mm` the plan asked for; null when as-needed. */
+	dueAt: string | null
 	/** The `yyyy-MM-ddTHH:mm` it was actually settled. */
 	at: string
 	grandchildId: GrandchildId
@@ -262,12 +262,12 @@ export function skipDose(input: SettleInput) {
 /** Takes a dose back out of the log, and the pills back into the box. */
 export function undoDose(
 	medicineId: string,
-	dueAt: string,
+	dueAt: string | null,
 	grandchildId: GrandchildId
 ) {
 	const undone = useDoseStore
 		.getState()
-		.entries.find(
+		.entries.findLast(
 			(entry) =>
 				isSettled(entry) &&
 				entry.medicineId === medicineId &&

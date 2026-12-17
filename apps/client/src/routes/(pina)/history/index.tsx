@@ -115,7 +115,9 @@ function HistoryRow({ entry }: { entry: DoseEntry }) {
 			<div className='min-w-0 flex-1 leading-snug'>
 				<h3 className='break-words font-bold'>{entry.name}</h3>
 				<p className='text-sm'>
-					{t('pina:history.tablets', { count: entry.dose })}
+					{t(MEDICINE_LOOKS[entry.look].unit.countKey, {
+						count: entry.dose
+					})}
 					{entry.status !== 'missed' &&
 						` · ${GRANDCHILDREN[entry.grandchildId].name}`}
 				</p>

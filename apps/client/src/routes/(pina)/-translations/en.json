@@ -1,4 +1,41 @@
 {
+	"ask": {
+		"boyfriend": {
+			"answer": "“Nobody, it's the wind.” The wind is wearing a ring.",
+			"question": "Who's behind you?"
+		},
+		"change_grandchild": "Change grandchild",
+		"dealer": {
+			"message_one": "hey, granny's down to {{count}}. the usual? 👀",
+			"message_other": "hey, granny's down to {{count}}. the usual? 👀",
+			"name": "Unknown number"
+		},
+		"give": "Give it",
+		"left_today_one": "{{count}} more time today",
+		"left_today_other": "{{count}} more times today",
+		"low": "{{name}} is running low: {{stock}} at home. Stop by the pharmacy.",
+		"max_reached": "That's enough for today. Ask again after midnight.",
+		"next": {
+			"answer": "“Me? Nothing, dear. I feel great.” The plan disagrees:",
+			"question": "What do you need to take?"
+		},
+		"other": {
+			"answer": "“Let me see what's in the drawer.”",
+			"empty": "Nothing for emergencies in the drawer. For now.",
+			"question": "Need anything else?"
+		},
+		"out": "Not enough left for one dose.",
+		"prompt": "What do you ask her?",
+		"restock": "Update the stock",
+		"taken": {
+			"answer": "“I don't remember. Ask WhatsApp.” It's written here:",
+			"empty": "Nothing yet today. Not even a sweet.",
+			"question": "What have you taken?"
+		},
+		"tap_to_skip": "Tap to get back ashore",
+		"titanic": "I'm flying!",
+		"title": "{{name}}, question Grandma"
+	},
 	"chat": {
 		"event": {
 			"given": "{{name}} gave {{medicine}} at {{time}}",
@@ -61,6 +98,8 @@
 	},
 	"drugs": {
 		"add": "Add medicine",
+		"dose_joints_one": "{{count}} joint each time",
+		"dose_joints_other": "{{count}} joints each time",
 		"dose_one": "{{count}} tablet each time",
 		"dose_other": "{{count}} tablets each time",
 		"duration": {
@@ -85,6 +124,7 @@
 			"days": "How many days",
 			"description": "Copy it from the box, not from Grandma's memory.",
 			"dose": "Tablets each time",
+			"dose_joints": "Joints each time",
 			"duration": "For how long",
 			"edit_title": "Adjust {{name}}",
 			"first_time": "Time of the first dose",
@@ -102,6 +142,7 @@
 			"starts_on": "Starting on",
 			"stock": "Tablets at home",
 			"stock_hint": "Actually count them. They always run out early.",
+			"stock_joints": "Joints at home",
 			"time": "Time {{number}}"
 		},
 		"frequency": {
@@ -124,6 +165,8 @@
 			"xanax": "Before phone calls, never during."
 		},
 		"out": "All gone",
+		"stock_joints_one": "{{count}} joint at home",
+		"stock_joints_other": "{{count}} joints at home",
 		"stock_one": "{{count}} tablet at home",
 		"stock_other": "{{count}} tablets at home",
 		"title": "Grandma's pharmacy",
@@ -160,6 +203,8 @@
 		"empty": "No doses recorded yet. The doctor won't have much to ask.",
 		"given": "Given",
 		"intro": "Who gave what, and when. Show it to the doctor with your head held high.",
+		"joints_one": "{{count}} joint",
+		"joints_other": "{{count}} joints",
 		"late": "Late, it was due at {{time}}",
 		"missed": "Forgotten",
 		"shady_close": "The doctor's coming!",
@@ -176,9 +221,10 @@
 		"dose": "Shift",
 		"drugs": "Medicines",
 		"history": "History",
-		"label": "Main menu"
+		"label": "Main menu",
+		"nonna": "Grandma"
 	},
-	"nonna_alt": "Grandma Pina at the bow of a cruise ship, arms spread wide. Two mysterious hands hold her by the waist.",
+	"nonna_alt": "Grandma Pina at the bow of a cruise ship, arms spread wide and a lit joint in her mouth. Two mysterious hands hold her by the waist.",
 	"reset": {
 		"action": "Restore sample data",
 		"done": "Everything as before. Boyfriend included."
@@ -214,9 +260,5 @@
 		"rest_title": "The rest of the day",
 		"skip": "Skip",
 		"skipped_by": "Dose skipped by {{name}}"
-	},
-	"units": {
-		"pills_one": "{{count}} pill",
-		"pills_other": "{{count}} pills"
 	}
 }

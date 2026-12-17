@@ -1,5 +1,10 @@
 import { Link, useMatchRoute } from '@tanstack/react-router'
-import { CalendarClock, Pill, ScrollText } from 'lucide-react'
+import {
+	CalendarClock,
+	MessageCircleQuestion,
+	Pill,
+	ScrollText
+} from 'lucide-react'
 import { useTranslation } from '@/lib/i18n'
 import { useShiftStore } from '@/routes/(pina)/-stores/shift-store'
 
@@ -33,6 +38,11 @@ export function MainMenu() {
 }
 
 const ITEMS = [
+	{
+		to: '/nonna',
+		labelKey: 'pina:menu.nonna',
+		icon: MessageCircleQuestion
+	},
 	{ to: '/dose', labelKey: 'pina:menu.dose', icon: CalendarClock },
 	{ to: '/drugs', labelKey: 'pina:menu.drugs', icon: Pill },
 	{ to: '/history', labelKey: 'pina:menu.history', icon: ScrollText }
