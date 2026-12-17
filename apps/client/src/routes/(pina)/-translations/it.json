@@ -9,6 +9,81 @@
 		"late": "Lo Xanax delle 14:00 è in ritardo di un'ora. La nonna dice che sta benissimo.",
 		"title": "{{name}}, tocca a te"
 	},
+	"drugs": {
+		"add": "Aggiungi medicina",
+		"dose_one": "{{count}} compressa per volta",
+		"dose_other": "{{count}} compresse per volta",
+		"duration": {
+			"days_one": "Solo il {{from}}",
+			"days_other": "Per {{count}} giorni, dal {{from}} al {{to}}",
+			"ongoing": "Senza scadenza"
+		},
+		"edit": "Modifica {{name}}",
+		"empty_text": "La nonna è guarita, oppure qualcuno ha svuotato il cassetto.",
+		"empty_title": "Nessuna medicina",
+		"errors": {
+			"date": "Scegli un giorno.",
+			"name": "Serve un nome. «Quella rosa» non basta.",
+			"positive": "Scrivi un numero intero, da 1 in su.",
+			"stock": "Scrivi un numero intero, anche 0.",
+			"time": "Scegli un orario."
+		},
+		"form": {
+			"add_time": "Aggiungi orario",
+			"add_title": "Nuova medicina",
+			"as_needed": "Solo al bisogno",
+			"days": "Quanti giorni",
+			"description": "Copia dalla scatola, non dai ricordi della nonna.",
+			"dose": "Compresse per volta",
+			"duration": "Per quanto",
+			"edit_title": "Sistema {{name}}",
+			"first_time": "Ora della prima dose",
+			"fixed": "A orari fissi",
+			"for_days": "Per un po' di giorni",
+			"frequency": "Quando la prende",
+			"hours": "Ogni quante ore",
+			"interval": "Ogni tot ore",
+			"max_per_day": "Massimo al giorno",
+			"name": "Nome",
+			"ongoing": "Sempre",
+			"remove": "Togli dal piano",
+			"remove_time": "Togli orario {{number}}",
+			"save": "Salva",
+			"starts_on": "Dal giorno",
+			"stock": "Compresse in casa",
+			"stock_hint": "Contale davvero. Finiscono sempre prima del previsto.",
+			"time": "Orario {{number}}"
+		},
+		"frequency": {
+			"as_needed_one": "Al bisogno, massimo {{count}} volta al giorno",
+			"as_needed_other": "Al bisogno, massimo {{count}} volte al giorno",
+			"fixed": "Ogni giorno alle {{times}}",
+			"interval_one": "Ogni ora, la prima il {{date}} alle {{time}}",
+			"interval_other": "Ogni {{count}} ore, la prima il {{date}} alle {{time}}"
+		},
+		"intro": "Tutto quello che prende, quando, e quanto ne resta. Lei dice che sono caramelle.",
+		"lasts_one": "Basta per circa {{count}} giorno",
+		"lasts_other": "Bastano per circa {{count}} giorni",
+		"low": "Da ricomprare",
+		"notes": {
+			"cannabis": "Terapeutica. Se ride da sola, sta funzionando.",
+			"ecstasy": "Compleanni, capodanno e tombole importanti.",
+			"generic": "Nuova arrivata. La nonna la guarda con sospetto.",
+			"lexotan": "Una sera sì e una no. Le sere no c'è il burraco.",
+			"valium": "Quando chiama l'amministratore di condominio.",
+			"xanax": "Prima delle telefonate, mai durante."
+		},
+		"out": "Finita",
+		"stock_one": "{{count}} compressa in casa",
+		"stock_other": "{{count}} compresse in casa",
+		"title": "La farmacia di nonna",
+		"toast": {
+			"added": "{{name}} è nel piano. La nonna ha già chiesto se è alla fragola.",
+			"removed": "{{name}} non è più nel piano.",
+			"undo": "Annulla",
+			"updated": "{{name}}: modifiche salvate."
+		}
+	},
 	"grandchildren": {
 		"anna": "Ha creato il gruppo WhatsApp",
 		"luca": "«Ma non gliel'avevi data tu?»",
@@ -19,6 +94,11 @@
 		"nobody": "«Nessuno, tesoro. È il vento.»",
 		"who": "«Nonna, chi c'è dietro di te?»",
 		"wind": "«Il vento ha 32 anni.»"
+	},
+	"menu": {
+		"dose": "Turno",
+		"drugs": "Medicine",
+		"label": "Menu principale"
 	},
 	"nonna_alt": "Nonna Pina a braccia aperte sulla prua di una nave da crociera. Due mani misteriose la tengono per i fianchi.",
 	"reset": {

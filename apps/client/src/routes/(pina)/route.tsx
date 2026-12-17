@@ -2,6 +2,8 @@ import { Button } from '@repo/ui/button'
 import { createFileRoute, Outlet } from '@tanstack/react-router'
 import { toast } from 'sonner'
 import { useTranslation } from '@/lib/i18n'
+import { MainMenu } from './-components/main-menu'
+import { useMedicineStore } from './-stores/medicine-store'
 import { useShiftStore } from './-stores/shift-store'
 
 export const Route = createFileRoute('/(pina)')({
@@ -36,9 +38,13 @@ function Sea() {
 			>
 				<path d='M0 22V12q12.5-16 25 0t25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0V22z' />
 			</svg>
+			<MainMenu />
 			<Button
 				className='h-12 text-base text-poster-foam underline focus-visible:ring-poster-foam'
 				onClick={async () => {
+					useMedicineStore.setState(
+						useMedicineStore.getInitialState()
+					)
 					useShiftStore.setState(useShiftStore.getInitialState())
 					await navigate({ to: '/' })
 					toast.success(t('pina:reset.done'))

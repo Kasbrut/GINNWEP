@@ -206,6 +206,20 @@
 	--sidebar-ring: oklch(0.556 0 0);
 }
 
+/* Shared form controls inside the (pina) dialogs: poster colors in both themes. */
+.poster-surface {
+	color-scheme: light;
+	--background: var(--color-poster-foam);
+	--foreground: var(--color-poster-ink);
+	--primary: var(--color-poster-ink);
+	--primary-foreground: var(--color-poster-foam);
+	--muted: #14193a1a;
+	--border: #14193a80;
+	--input: #14193a80;
+	--ring: var(--color-poster-sea);
+	--destructive: var(--color-poster-hull-shade);
+}
+
 @layer base {
 	* {
 		@apply border-border outline-ring/50;

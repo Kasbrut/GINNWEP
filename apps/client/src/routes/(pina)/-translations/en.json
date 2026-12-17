@@ -9,6 +9,81 @@
 		"late": "The 2 pm Xanax is an hour late. Grandma says she feels great.",
 		"title": "{{name}}, you're up"
 	},
+	"drugs": {
+		"add": "Add medicine",
+		"dose_one": "{{count}} tablet each time",
+		"dose_other": "{{count}} tablets each time",
+		"duration": {
+			"days_one": "Only on {{from}}",
+			"days_other": "For {{count}} days, {{from}} to {{to}}",
+			"ongoing": "No end date"
+		},
+		"edit": "Edit {{name}}",
+		"empty_text": "Either Grandma is cured, or someone emptied the drawer.",
+		"empty_title": "No medicines",
+		"errors": {
+			"date": "Pick a day.",
+			"name": "It needs a name. “The pink one” won't do.",
+			"positive": "Enter a whole number, 1 or more.",
+			"stock": "Enter a whole number, 0 is fine.",
+			"time": "Pick a time."
+		},
+		"form": {
+			"add_time": "Add a time",
+			"add_title": "New medicine",
+			"as_needed": "Only as needed",
+			"days": "How many days",
+			"description": "Copy it from the box, not from Grandma's memory.",
+			"dose": "Tablets each time",
+			"duration": "For how long",
+			"edit_title": "Adjust {{name}}",
+			"first_time": "Time of the first dose",
+			"fixed": "At fixed times",
+			"for_days": "For a few days",
+			"frequency": "When she takes it",
+			"hours": "Hours between doses",
+			"interval": "Every so many hours",
+			"max_per_day": "Maximum per day",
+			"name": "Name",
+			"ongoing": "Always",
+			"remove": "Remove from plan",
+			"remove_time": "Remove time {{number}}",
+			"save": "Save",
+			"starts_on": "Starting on",
+			"stock": "Tablets at home",
+			"stock_hint": "Actually count them. They always run out early.",
+			"time": "Time {{number}}"
+		},
+		"frequency": {
+			"as_needed_one": "As needed, at most once a day",
+			"as_needed_other": "As needed, at most {{count}} times a day",
+			"fixed": "Every day at {{times}}",
+			"interval_one": "Every hour, first one on {{date}} at {{time}}",
+			"interval_other": "Every {{count}} hours, first one on {{date}} at {{time}}"
+		},
+		"intro": "Everything she takes, when, and how much is left. She says they're sweets.",
+		"lasts_one": "Enough for about {{count}} day",
+		"lasts_other": "Enough for about {{count}} days",
+		"low": "Buy more",
+		"notes": {
+			"cannabis": "Medical. If she's laughing on her own, it's working.",
+			"ecstasy": "Birthdays, New Year's Eve and serious bingo.",
+			"generic": "New here. Grandma is eyeing it with suspicion.",
+			"lexotan": "Every other evening. The others are for cards.",
+			"valium": "For when the building manager calls.",
+			"xanax": "Before phone calls, never during."
+		},
+		"out": "All gone",
+		"stock_one": "{{count}} tablet at home",
+		"stock_other": "{{count}} tablets at home",
+		"title": "Grandma's pharmacy",
+		"toast": {
+			"added": "{{name}} is in the plan. Grandma already asked if it's strawberry.",
+			"removed": "{{name}} is no longer in the plan.",
+			"undo": "Undo",
+			"updated": "{{name}}: changes saved."
+		}
+	},
 	"grandchildren": {
 		"anna": "Started the WhatsApp group",
 		"luca": "“Didn't you give it to her?”",
@@ -19,6 +94,11 @@
 		"nobody": "“Nobody, dear. It's the wind.”",
 		"who": "“Grandma, who's that behind you?”",
 		"wind": "“The wind is 32 years old.”"
+	},
+	"menu": {
+		"dose": "Shift",
+		"drugs": "Medicines",
+		"label": "Main menu"
 	},
 	"nonna_alt": "Grandma Pina at the bow of a cruise ship, arms spread wide. Two mysterious hands hold her by the waist.",
 	"reset": {
