@@ -1,4 +1,55 @@
 {
+	"chat": {
+		"event": {
+			"given": "{{name}} gave {{medicine}} at {{time}}",
+			"skipped": "{{name}} skipped {{medicine}} at {{time}}",
+			"undone": "{{name}} undid the last entry for {{medicine}}"
+		},
+		"input_label": "Write a message",
+		"input_placeholder": "Write a message…",
+		"label": "Chat",
+		"members": "Anna, Luca, Paolo. Not Kevin.",
+		"open_one": "Open the chat, 1 unread message",
+		"open_other": "Open the chat, {{count}} unread messages",
+		"open_zero": "Open the chat",
+		"presets": {
+			"kevin": {
+				"ask": "She asked about Kevin. What do I say?",
+				"reply": "That he's in Ibiza. For two weeks now."
+			},
+			"sleeping": {
+				"ask": "Is she asleep? I think she's asleep.",
+				"reply": "Check she's breathing. Then check she still has her wallet."
+			},
+			"stock": {
+				"ask": "Are there pills left or did she sell them?",
+				"reply": "Count them yourself. I stopped trusting her after Tuesday."
+			},
+			"swap": {
+				"ask": "Can someone take over? Kevin is on the sofa.",
+				"reply": "On my way. Don't touch anything. And don't talk to him."
+			},
+			"valium": {
+				"ask": "She mistook the Valium for candy.",
+				"reply": "At least she's calm today. Log the dose, please."
+			},
+			"xanax": {
+				"ask": "Did you already give the 2 pm Xanax?",
+				"reply": "I thought you did. Log it, let's not do an encore."
+			}
+		},
+		"quick": "Reply with…",
+		"quips": {
+			"doctor": "Noting it in the history, the doctor will ask questions.",
+			"kevin": "Got it. Meanwhile, check she hasn't called Kevin.",
+			"paolo": "Ok. I read it at 9:12, so in theory I'm already there.",
+			"she": "Sure, sure. But what does she say?"
+		},
+		"send": "Send",
+		"title": "The grandchildren's chat",
+		"today": "Today",
+		"typing": "{{name}} is typing…"
+	},
 	"choose": {
 		"intro": "84 years old, a 32-year-old boyfriend, five medicines. And three grandchildren who should remember them.",
 		"question": "Who's on duty?",
@@ -6,7 +57,6 @@
 	},
 	"dose": {
 		"change_grandchild": "Change grandchild",
-		"late": "The 2 pm Xanax is an hour late. Grandma says she feels great.",
 		"title": "{{name}}, you're up"
 	},
 	"drugs": {
@@ -84,6 +134,17 @@
 			"updated": "{{name}}: changes saved."
 		}
 	},
+	"give": {
+		"cancel": "Cancel",
+		"confirm": "Confirm",
+		"confirm_anyway": "Give it anyway",
+		"description": "{{dose}}, planned for {{time}}.",
+		"done": "{{name}}: marked as given.",
+		"double_dose": "{{name}} already gave one at {{time}}. Better not to do an encore.",
+		"time_label": "What time was it given?",
+		"title": "Did you give {{name}}?",
+		"undo": "Undo"
+	},
 	"grandchildren": {
 		"anna": "Started the WhatsApp group",
 		"luca": "“Didn't you give it to her?”",
@@ -121,5 +182,41 @@
 	"reset": {
 		"action": "Restore sample data",
 		"done": "Everything as before. Boyfriend included."
+	},
+	"skip": {
+		"cancel": "Back",
+		"confirm": "Mark as skipped",
+		"description": "It stays in the history, and the pills are left alone.",
+		"done": "{{name}}: skipped.",
+		"note_label": "Why? (optional)",
+		"note_placeholder": "Asleep, refused, said she feels great…",
+		"title": "Skip {{name}}?"
+	},
+	"stock": {
+		"low_one": "Lasts 1 more day",
+		"low_other": "Lasts {{count}} more days"
+	},
+	"today": {
+		"all_done_body": "Every dose of today is settled. Grandma Pina approves, the boyfriend had no say.",
+		"all_done_title": "Safe in port, for today",
+		"dose_at": "{{dose}} · at {{time}}",
+		"due_in": "in {{duration}}",
+		"give": "Dose given",
+		"give_cannabis": "Given, so chill",
+		"give_ecstasy": "Given, let's dance",
+		"give_lexotan": "Given, sweet dreams",
+		"give_valium": "Given, all calm",
+		"give_xanax": "Given, zen mode",
+		"given_by": "Dose given by {{name}} at {{time}}",
+		"late_by": "{{duration}} late",
+		"late_quip": "Grandma says she feels great. That's not an answer.",
+		"next": "Next dose",
+		"rest_title": "The rest of the day",
+		"skip": "Skip",
+		"skipped_by": "Dose skipped by {{name}}"
+	},
+	"units": {
+		"pills_one": "{{count}} pill",
+		"pills_other": "{{count}} pills"
 	}
 }

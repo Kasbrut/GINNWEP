@@ -1,4 +1,55 @@
 {
+	"chat": {
+		"event": {
+			"given": "{{name}} ha dato {{medicine}} alle {{time}}",
+			"skipped": "{{name}} ha saltato {{medicine}} alle {{time}}",
+			"undone": "{{name}} ha annullato l'ultima registrazione di {{medicine}}"
+		},
+		"input_label": "Scrivi un messaggio",
+		"input_placeholder": "Scrivi un messaggio…",
+		"label": "Chat",
+		"members": "Anna, Luca, Paolo. Kevin no.",
+		"open_one": "Apri la chat, 1 messaggio non letto",
+		"open_other": "Apri la chat, {{count}} messaggi non letti",
+		"open_zero": "Apri la chat",
+		"presets": {
+			"kevin": {
+				"ask": "Ha chiesto di Kevin. Cosa rispondo?",
+				"reply": "Che è a Ibiza. Da due settimane."
+			},
+			"sleeping": {
+				"ask": "Dorme? Credo dorma.",
+				"reply": "Controlla se respira. Poi se ha ancora il portafoglio."
+			},
+			"stock": {
+				"ask": "Ci sono ancora compresse o le ha vendute?",
+				"reply": "Contale tu. Io ho smesso di fidarmi dopo martedì."
+			},
+			"swap": {
+				"ask": "Mi date il cambio? Kevin è sul divano.",
+				"reply": "Arrivo. Non toccare niente. E non parlargli."
+			},
+			"valium": {
+				"ask": "Ha scambiato il Valium per le caramelle.",
+				"reply": "Almeno oggi è serena. Segna la dose, per favore."
+			},
+			"xanax": {
+				"ask": "Gliel'hai già dato lo Xanax delle 14?",
+				"reply": "Credevo l'avessi dato tu. Segnalo, non facciamo il bis."
+			}
+		},
+		"quick": "Rispondi con…",
+		"quips": {
+			"doctor": "Segnalo nello storico, che poi il medico fa domande.",
+			"kevin": "Ricevuto. Intanto controlla che non abbia chiamato Kevin.",
+			"paolo": "Ok. Io ho visualizzato alle 9:12, quindi in teoria sono già lì.",
+			"she": "Sì sì. Ma lei che dice?"
+		},
+		"send": "Invia",
+		"title": "La chat dei nipoti",
+		"today": "Oggi",
+		"typing": "{{name}} sta scrivendo…"
+	},
 	"choose": {
 		"intro": "84 anni, un fidanzato di 32, cinque medicine. E tre nipoti che dovrebbero ricordarsele.",
 		"question": "Chi è di turno?",
@@ -6,7 +57,6 @@
 	},
 	"dose": {
 		"change_grandchild": "Cambia nipote",
-		"late": "Lo Xanax delle 14:00 è in ritardo di un'ora. La nonna dice che sta benissimo.",
 		"title": "{{name}}, tocca a te"
 	},
 	"drugs": {
@@ -84,6 +134,17 @@
 			"updated": "{{name}}: modifiche salvate."
 		}
 	},
+	"give": {
+		"cancel": "Annulla",
+		"confirm": "Confermo",
+		"confirm_anyway": "Darla comunque",
+		"description": "{{dose}}, prevista alle {{time}}.",
+		"done": "{{name}}: segnata come data.",
+		"double_dose": "{{name}} gliene ha già data una alle {{time}}. Meglio non fare il bis.",
+		"time_label": "A che ora è stata data?",
+		"title": "Hai dato {{name}}?",
+		"undo": "Annulla"
+	},
 	"grandchildren": {
 		"anna": "Ha creato il gruppo WhatsApp",
 		"luca": "«Ma non gliel'avevi data tu?»",
@@ -121,5 +182,41 @@
 	"reset": {
 		"action": "Ripristina dati di prova",
 		"done": "Tutto come prima. Anche il fidanzato."
+	},
+	"skip": {
+		"cancel": "Indietro",
+		"confirm": "Segna come saltata",
+		"description": "Resta nello storico, e le compresse non si toccano.",
+		"done": "{{name}}: saltata.",
+		"note_label": "Perché? (facoltativo)",
+		"note_placeholder": "Dormiva, non voleva, ha detto che sta benissimo…",
+		"title": "Saltare {{name}}?"
+	},
+	"stock": {
+		"low_one": "Basta per 1 giorno",
+		"low_other": "Bastano per {{count}} giorni"
+	},
+	"today": {
+		"all_done_body": "Tutte le dosi di oggi sono sistemate. Nonna Pina approva, il fidanzato non ha avuto voce in capitolo.",
+		"all_done_title": "Rotta in porto, per oggi",
+		"dose_at": "{{dose}} · alle {{time}}",
+		"due_in": "tra {{duration}}",
+		"give": "Dose data",
+		"give_cannabis": "Dato, nonna serena",
+		"give_ecstasy": "Dato, si balla",
+		"give_lexotan": "Dato, sogni d'oro",
+		"give_valium": "Dato, calma piatta",
+		"give_xanax": "Dato, nonna zen",
+		"given_by": "Dose data da {{name}} alle {{time}}",
+		"late_by": "In ritardo di {{duration}}",
+		"late_quip": "La nonna dice che sta benissimo. Non è una risposta.",
+		"next": "Prossima dose",
+		"rest_title": "Il resto della giornata",
+		"skip": "Salta",
+		"skipped_by": "Dose saltata da {{name}}"
+	},
+	"units": {
+		"pills_one": "{{count}} compressa",
+		"pills_other": "{{count}} compresse"
 	}
 }

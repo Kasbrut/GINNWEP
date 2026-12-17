@@ -2,8 +2,10 @@ import { Button } from '@repo/ui/button'
 import { createFileRoute, Outlet } from '@tanstack/react-router'
 import { toast } from 'sonner'
 import { useTranslation } from '@/lib/i18n'
+import { ChatLauncher } from './-components/chat-launcher'
 import { Clock } from './-components/clock'
 import { MainMenu } from './-components/main-menu'
+import { useChatStore } from './-stores/chat-store'
 import { useClockStore } from './-stores/clock-store'
 import { useDoseStore } from './-stores/dose-store'
 import { useMedicineStore } from './-stores/medicine-store'
@@ -42,6 +44,7 @@ function Sea() {
 			>
 				<path d='M0 22V12q12.5-16 25 0t25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0V22z' />
 			</svg>
+			<ChatLauncher />
 			<MainMenu />
 			<Button
 				className='h-12 text-base text-poster-foam underline focus-visible:ring-poster-foam'
@@ -52,6 +55,7 @@ function Sea() {
 						useMedicineStore.getInitialState()
 					)
 					useShiftStore.setState(useShiftStore.getInitialState())
+					useChatStore.setState(useChatStore.getInitialState())
 					await navigate({ to: '/' })
 					toast.success(t('pina:reset.done'))
 				}}
