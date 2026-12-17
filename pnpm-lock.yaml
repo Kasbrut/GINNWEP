@@ -97,7 +97,7 @@ catalogs:
       specifier: ^5.0.12
       version: 5.0.14
 
-packageExtensionsChecksum: sha256-XjqYzbS5y1En02OI79u32+Y50Ull7XCbQ9hvGaN1XUc=
+packageExtensionsChecksum: sha256-lajBXotjtCmeXQdKkDjTpAU8+tF7/oo/T868F4+B1GE=
 
 importers:
 
@@ -142,7 +142,7 @@ importers:
         version: 5.2.8
       '@hookform/resolvers':
         specifier: 'catalog:'
-        version: 5.4.0(react-hook-form@7.78.0(react@19.2.7))
+        version: 5.4.0(react-hook-form@7.78.0(react@19.2.7))(zod@4.4.3)
       '@humanstech/humans-backend-backbone-v0-sdk':
         specifier: 'catalog:'
         version: 2.0.7
@@ -239,7 +239,7 @@ importers:
         version: 5.3.1
       '@hookform/resolvers':
         specifier: 'catalog:'
-        version: 5.4.0(react-hook-form@7.78.0(react@19.2.7))
+        version: 5.4.0(react-hook-form@7.78.0(react@19.2.7))(zod@4.4.3)
       '@humanstech/humans-backend-backbone-v0-sdk':
         specifier: 'catalog:'
         version: 2.0.7
@@ -432,7 +432,7 @@ importers:
         version: 3.2.2(react@19.2.7)
       '@hookform/resolvers':
         specifier: 'catalog:'
-        version: 5.4.0(react-hook-form@7.78.0(react@19.2.7))
+        version: 5.4.0(react-hook-form@7.78.0(react@19.2.7))(zod@4.4.3)
       '@platejs/basic-nodes':
         specifier: ^53.0.0
         version: 53.0.0(platejs@53.0.7(@types/react@19.2.17)(immer@10.2.0)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(scheduler@0.27.0)(use-sync-external-store@1.6.0(react@19.2.7)))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
@@ -919,6 +919,7 @@ packages:
     resolution: {integrity: sha512-EIsqr/t/qbinPIhGjMdtvutIN1Kk4uwbROE9/UQ93CAVGR7GkA7Y92+fX80OzXi/OB67jVFYwKGO1WzkxmkFZw==}
     peerDependencies:
       react-hook-form: ^7.55.0
+      zod: ^4.3.6
 
   '@humanstech/humans-backend-backbone-v0-sdk@2.0.7':
     resolution: {integrity: sha512-FWo/krDkkTB9jI+F971wlnUu+Z/tHBHFhSseenvqe99aQq+GLvYuJN9ZjZ3Nnu/MaoSWGV52/WsFgHo5856WuA==, tarball: https://npm.backend.k-stage.dev/@humanstech/humans-backend-backbone-v0-sdk-tgz/-/humanstech-humans-backend-backbone-v0-sdk-2.0.7.tgz}
@@ -5038,10 +5039,11 @@ snapshots:
     dependencies:
       hono: 4.12.23
 
-  '@hookform/resolvers@5.4.0(react-hook-form@7.78.0(react@19.2.7))':
+  '@hookform/resolvers@5.4.0(react-hook-form@7.78.0(react@19.2.7))(zod@4.4.3)':
     dependencies:
       '@standard-schema/utils': 0.3.0
       react-hook-form: 7.78.0(react@19.2.7)
+      zod: 4.4.3
 
   '@humanstech/humans-backend-backbone-v0-sdk@2.0.7':
     dependencies:

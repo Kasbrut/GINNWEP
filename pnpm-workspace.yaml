@@ -53,3 +53,7 @@ packageExtensions:
   '@humanstech/humans-backend-backbone-v0-sdk':
     dependencies:
       zod: ^4.3.6
+  # Imports zod without declaring it: bind it to the zod of whoever installs it, not to a hoisted copy.
+  '@hookform/resolvers':
+    peerDependencies:
+      zod: ^4.3.6
