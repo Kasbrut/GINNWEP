@@ -100,7 +100,7 @@ import {
 	type FakeOption
 } from '@/routes/(private)/-query/query-options'
 
-export const Route = createFileRoute('/(private)/')({
+export const Route = createFileRoute('/(private)/examples/')({
 	component: Home
 })
 
